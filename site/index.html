@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>硬件工程师资源导航 · 1000 个高频网站</title>
+<meta name="description" content="1000 个硬件工程师高频使用的电子网站与社区，全部链接经 HTTP 200 实测通过。">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主内容</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">⚡</span>
+      <div>
+        <h1>硬件工程师资源导航</h1>
+        <p class="sub" id="heroSub">1000 个高频网站 · 22 个分类 · 全部实测可访问</p>
+      </div>
+    </div>
+    <button id="themeBtn" class="icon-btn" type="button" aria-label="切换深浅色主题" title="切换主题">🌙</button>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="toolbar-inner">
+    <div class="search-wrap">
+      <span class="search-icon" aria-hidden="true">⌕</span>
+      <input id="q" type="search" placeholder="搜索名称、域名、标签、备注…（按 / 聚焦）" autocomplete="off" spellcheck="false" aria-label="搜索站点">
+      <button id="clearQ" class="clear-q" type="button" aria-label="清空搜索" hidden>✕</button>
+    </div>
+    <select id="region" aria-label="按地区筛选"></select>
+    <button id="favBtn" class="pill" type="button" aria-pressed="false">★ 收藏 <span id="favCount" class="badge">0</span></button>
+    <button id="randomBtn" class="pill" type="button">🎲 随机逛一个</button>
+  </div>
+</div>
+
+<div class="layout">
+  <aside class="sidebar" aria-label="分类导航">
+    <nav id="cats" class="cats"></nav>
+  </aside>
+
+  <main id="main">
+    <div class="meta-row">
+      <p id="resultInfo" role="status" aria-live="polite"></p>
+    </div>
+
+    <div id="grid" class="grid"></div>
+
+    <div id="empty" class="empty" hidden>
+      <p>没有匹配的站点。</p>
+      <button id="resetBtn" class="pill" type="button">清空筛选</button>
+    </div>
+
+    <div id="sentinel" class="sentinel" aria-hidden="true"></div>
+
+    <footer class="foot">
+      <p>数据生成于 <span id="genDate"></span>；全部链接经 HTTP 200 实测。备注为经验性说明，采购前请以站点实时信息为准。</p>
+    </footer>
+  </main>
+</div>
+
+<button id="topBtn" class="top-btn" type="button" aria-label="回到顶部" hidden>↑</button>
+
+<script src="data/sites.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

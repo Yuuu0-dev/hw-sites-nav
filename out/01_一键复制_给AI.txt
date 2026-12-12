@@ -1,0 +1,1002 @@
+# 硬件工程师高频网站资源库 1000 条
+# 格式：编号\t名称\t网址\t分类\t备注
+1	Future Electronics	https://www.futureelectronics.com/	采购分销	库存查询方便，技术支持较强
+2	RS Online	https://www.rs-online.com/	采购分销	工业与 MRO 品类多，工程样品采购快
+3	RS 中国	https://china.rs-online.com/	采购分销	RS 中国站，含工业与电子料
+4	Newark	https://www.newark.com/	采购分销	北美分销，与 Farnell 同集团
+5	element14	https://www.element14.com/	采购分销	分销加工程师社区，资料与活动多
+6	Sager	https://www.sager.com/	采购分销	机电元件与开关电源分销
+7	Master Electronics	https://www.masterelectronics.com/	采购分销	北美现货分销，适合比价
+8	Onlinecomponents	https://www.onlinecomponents.com/	采购分销	聚合多家库存，适合找停产料
+9	CoreStaff	https://www.corestaff.co.jp/	采购分销	日本代理分销
+10	中电港	https://www.cecport.com/	采购分销	中电港，国产与进口料供应
+11	科通	https://www.comtech.com.cn/	采购分销	老牌代理，FPGA 与射频线丰富
+12	大联大	https://www.wpgholdings.com/	采购分销	亚太大型控股分销集团
+13	文晔	https://www.wtmec.com/	采购分销	台湾代理分销，覆盖 TI 与 ST 等线
+14	立创商城	https://www.szlcsc.com/	采购分销	国产与常用料自营，价格低，配立创EDA
+15	LCSC	https://www.lcsc.com/	采购分销	立创国际站，海外买国产料首选
+16	华秋商城	https://www.hqchip.com/	采购分销	华秋（原电子发烧友商城），配套 PCBA
+17	云汉芯城	https://www.ickey.cn/	采购分销	国产自营加一站式 BOM 配单
+18	唯样商城	https://www.oneyac.com/	采购分销	自营现货，常用阻容感齐全
+19	华强电子网	https://www.hqew.com/	采购分销	华强北现货与供应商信息
+20	千石電商	https://www.sengoku.co.jp/	采购分销	日本元件电商，品类细
+21	共立電子	https://www.kyohritsu.com/	采购分销	日本元件与制作套件
+22	スイッチサイエンス	https://www.switch-science.com/	采购分销	日本创客硬件与开发板
+23	icshop 台湾	https://www.icshop.com.tw/	采购分销	台湾 IC 与元件电商
+24	勝特力	https://www.100y.com.tw/	采购分销	台湾老牌元件与工具
+25	GroupGets	https://groupgets.com/	采购分销	小批量团购与定制板卡
+26	AliExpress	https://www.aliexpress.com/	采购分销	跨境小单，模块与配件性价比高
+27	Alibaba	https://www.alibaba.com/	采购分销	外贸批发询盘，看清起订量与 MOQ
+28	1688	https://www.1688.com/	采购分销	国内批发，找料与代工常用
+29	Made-in-China	https://www.made-in-china.com/	采购分销	外贸 B2B，供应商资质可查
+30	ST eStore	https://estore.st.com/	采购分销	ST 官方开发板与样品商城
+31	element14 新加坡	https://sg.element14.com/	采购分销	东南亚采购入口
+32	element14 印度	https://in.element14.com/	采购分销	印度采购入口
+33	Sunrom	https://www.sunrom.com/	采购分销	印度元件与小批量采购
+34	淘宝	https://www.taobao.com/	采购分销	零散元件与配件，注意假货风险
+35	闲鱼	https://www.goofish.com/	采购分销	二手仪器与拆机件流转
+36	京东	https://www.jd.com/	采购分销	工具与配件，发票与物流方便
+37	天猫	https://www.tmall.com/	采购分销	品牌旗舰店，正品相对有保障
+38	拍明芯城	https://www.iczoom.com/	采购分销	自营加配单，缺货料可询
+39	中国供应商	https://cn.china.cn/	采购分销	国内供应商目录与询价
+40	RS 日本	https://jp.rs-online.com/	采购分销	RS 日本站
+41	RS 德国	https://de.rs-online.com/	采购分销	RS 德国站
+42	硬之城	https://www.allchips.com/	采购分销	BOM 配单与国产替代
+43	天眼查	https://www.tianyancha.com/	采购分销	供应商背景与风险核查
+44	企查查	https://www.qcc.com/	采购分销	企业信息与司法风险
+45	中国裁判文书网	https://wenshu.court.gov.cn/	采购分销	供应商诉讼风险核查
+46	中国执行信息公开网	http://zxgk.court.gov.cn/	采购分销	失信与被执行信息
+47	益登科技	https://www.edomtech.com/	采购分销	代理线与方案支持
+48	Rochester Electronics	https://www.rocelec.com/	采购分销	停产与 EOL 器件授权渠道
+49	Findchips	https://www.findchips.com/	数据手册	按型号聚合各分销商库存与价格
+50	芯查查	https://www.xcc.com/	数据手册	国产替代与型号参数查询，资料较全
+51	采芯网	https://www.findic.com/	数据手册	中文库存比价搜索
+52	icspec	https://www.icspec.com/	数据手册	中文规格书与替代型号查询
+53	Datasheet Archive	https://www.datasheetarchive.com/	数据手册	老器件与停产料手册归档
+54	Datasheet4U	https://www.datasheet4u.com/	数据手册	免费手册检索
+55	ICPDF	https://www.icpdf.com/	数据手册	中文 PDF 手册检索
+56	Digchip	https://www.digchip.com/	数据手册	手册加替代型号查询
+57	SnapEDA	https://www.snapeda.com/	数据手册	免费符号、封装与 3D 模型下载
+58	Ultra Librarian	https://www.ultralibrarian.com/	数据手册	多 EDA 格式符号与封装库
+59	PCB Libraries	https://www.pcblibraries.com/	数据手册	IPC 标准封装生成器与库
+60	Nexar	https://www.nexar.com/	数据手册	供应链与元件数据 API
+61	Z2Data	https://www.z2data.com/	数据手册	BOM 风险与生命周期分析
+62	德州仪器 TI	https://www.ti.com/	芯片原厂	模拟与电源龙头，手册、参考设计、工具最全
+63	TI 参考设计	https://www.ti.com/reference-designs/	芯片原厂	带原理图与测试数据的完整参考设计
+64	Analog Devices	https://www.analog.com/	芯片原厂	高精度模拟与信号链，手册极详细
+65	ADI 实验室电路	https://www.analog.com/en/resources/reference-designs/circuits-from-the-lab.html	芯片原厂	经过实测的完整信号链电路方案
+66	意法半导体 ST	https://www.st.com/	芯片原厂	STM32 生态，文档与工具链完善
+67	恩智浦 NXP	https://www.nxp.com/	芯片原厂	汽车与安全芯片，i.MX 与 LPC 生态
+68	英飞凌 Infineon	https://www.infineon.com/	芯片原厂	功率器件与车规 MCU 主力供应商
+69	瑞萨 Renesas	https://www.renesas.com/	芯片原厂	车规与工业 MCU，RA/RX 系列
+70	乐鑫 Espressif	https://www.espressif.com/	芯片原厂	ESP32 系列，文档与开源生态极强
+71	Silicon Labs	https://www.silabs.com/	芯片原厂	无线 SoC 与时钟芯片
+72	高通 Qualcomm	https://www.qualcomm.com/	芯片原厂	移动 SoC 与射频前端，资料需授权
+73	博通 Broadcom	https://www.broadcom.com/	芯片原厂	网络与交换芯片，文档部分需 NDA
+74	英特尔 Intel	https://www.intel.com/	芯片原厂	处理器与平台资料，Altera FPGA 同源
+75	AMD	https://www.amd.com/	芯片原厂	处理器与 Xilinx FPGA 母公司
+76	NVIDIA	https://www.nvidia.com/	芯片原厂	GPU 与 Jetson 边缘计算平台
+77	联发科 MediaTek	https://www.mediatek.com/	芯片原厂	消费与 IoT SoC，方案资料较多
+78	瑞昱 Realtek	https://www.realtek.com/	芯片原厂	网卡/声卡/无线芯片，参考设计多
+79	Marvell	https://www.marvell.com/	芯片原厂	网络与存储控制器
+80	Synaptics	https://www.synaptics.com/	芯片原厂	触控与生物识别芯片
+81	AMD Xilinx	https://www.xilinx.com/	芯片原厂	FPGA 主流平台，Vivado 工具与 IP
+82	Altera	https://www.altera.com/	芯片原厂	原 Intel FPGA，Quartus 生态
+83	Lattice	https://www.latticesemi.com/	芯片原厂	低功耗小容量 FPGA，接口桥接常用
+84	Efinix	https://www.efinixinc.com/	芯片原厂	低成本 FPGA，内置 RISC-V 硬核
+85	高云 Gowin	https://www.gowinsemi.com/	芯片原厂	国产 FPGA，小容量替代常用
+86	安路 Anlogic	https://www.anlogic.com/	芯片原厂	国产 FPGA，工控与消费方案
+87	紫光同创	https://www.pangomicro.com/	芯片原厂	国产 FPGA，通信与工控
+88	Achronix	https://www.achronix.com/	芯片原厂	高速 FPGA 与 eFPGA IP
+89	三星半导体	https://semiconductor.samsung.com/	芯片原厂	存储龙头，DRAM/NAND 手册与选型
+90	SK hynix	https://www.skhynix.com/	芯片原厂	存储大厂，产品目录与封装资料
+91	Micron 美光	https://www.micron.com/	芯片原厂	存储与模组，选型工具好用
+92	Kioxia 铠侠	https://www.kioxia.com/	芯片原厂	NAND 与 eMMC/UFS 主力
+93	Macronix 旺宏	https://www.macronix.com/	芯片原厂	NOR Flash 老牌供应商
+94	Alliance Memory	https://www.alliancememory.com/	芯片原厂	停产 SRAM/DRAM 的兼容替代
+95	长江存储 YMTC	https://www.ymtc.com/	芯片原厂	国产 3D NAND 主力
+96	长鑫存储 CXMT	https://www.cxmt.com/	芯片原厂	国产 DRAM 主力
+97	江波龙 Longsys	https://www.longsys.com/	芯片原厂	存储模组与嵌入式存储
+98	佰维 BIWIN	https://www.biwin.com.cn/	芯片原厂	存储模组与 SiP 封装
+99	东芯 Dosilicon	https://www.dosilicon.com/	芯片原厂	国产中小容量存储
+100	晶豪 ESMT	https://www.esmt.com.tw/	芯片原厂	利基型存储与音频芯片
+101	钰创 Etron	https://www.etron.com/	芯片原厂	存储与 USB 控制器
+102	MPS 芯源系统	https://www.monolithicpower.com/	芯片原厂	电源管理强，在线设计工具好用
+103	立锜 Richtek	https://www.richtek.com/	芯片原厂	电源管理与充电芯片，方案多
+104	圣邦微 SG Micro	https://www.sg-micro.com/	芯片原厂	国产模拟器件，替代型号齐全
+105	思瑞浦 3PEAK	https://www.3peakic.com.cn/	芯片原厂	国产高性能模拟与接口
+106	安森美 onsemi	https://www.onsemi.com/	芯片原厂	功率器件与图像传感器
+107	Vishay	https://www.vishay.com/	芯片原厂	分立与被动件大全，参数筛选强
+108	ROHM 罗姆	https://www.rohm.com/	芯片原厂	分立与 SiC 功率器件
+109	东芝半导体	https://toshiba.semicon-storage.com/	芯片原厂	分立器件、光耦与存储
+110	Nexperia 安世	https://www.nexperia.com/	芯片原厂	逻辑与分立器件，车规料多
+111	Littelfuse	https://www.littelfuse.com/	芯片原厂	电路保护与功率控制
+112	Semtech	https://www.semtech.com/	芯片原厂	LoRa 射频与电路保护
+113	MaxLinear	https://www.maxlinear.com/	芯片原厂	接口与宽带射频芯片
+114	芯朋微 Chipown	https://www.chipown.com.cn/	芯片原厂	国产 AC-DC 与家电电源
+115	南芯 Southchip	https://www.southchip.com/	芯片原厂	快充与升降压电源
+116	杰华特 Joulwatt	https://www.joulwatt.com/	芯片原厂	国产电源管理，替代 TI/ADI 常用
+117	英集芯 Injoinic	https://www.injoinic.com/	芯片原厂	协议与快充集成方案
+118	帝奥微 DIOO	https://www.dioo.com/	芯片原厂	模拟开关与信号链
+119	士兰微	https://www.silan.com.cn/	芯片原厂	IDM 模式，功率与 MCU
+120	平头哥 T-Head	https://www.t-head.cn/	芯片原厂	玄铁 RISC-V 处理器 IP
+121	SiFive	https://www.sifive.com/	芯片原厂	RISC-V 处理器 IP 与开发板
+122	芯来 Nuclei	https://www.nucleisys.com/	芯片原厂	国产 RISC-V 处理器 IP
+123	沁恒 WCH	https://www.wch.cn/	芯片原厂	USB 与以太网 MCU，资料与例程全
+124	炬芯 Actions	https://www.actions-semi.com/	芯片原厂	音频与低功耗 SoC
+125	恒玄 Bestechnic	https://www.bestechnic.com/	芯片原厂	智能音频与蓝牙芯片
+126	兆易创新 GigaDevice	https://www.gigadevice.com/	芯片原厂	NOR Flash 与 GD32 MCU 主力
+127	GD32 MCU	https://www.gd32mcu.com/	芯片原厂	GD32 官方资料与选型
+128	华大半导体 HDSC	https://www.hdsc.com.cn/	芯片原厂	HC32 系列 MCU 与安全芯片
+129	国民技术 Nations	https://www.nationstech.com/	芯片原厂	安全芯片与通用 MCU
+130	中颖电子	https://www.sinowealth.com/	芯片原厂	家电与工控 MCU
+131	灵动微电子 MM32	https://www.mindmotion.com.cn/	芯片原厂	MM32 系列，STM32 兼容度高
+132	航顺芯片	https://www.hsxp-hk.com/	芯片原厂	HK32 系列，常见 STM32 替代
+133	中微半导体	https://www.mcu.com.cn/	芯片原厂	8 位与 32 位 MCU
+134	华润微电子	https://www.crmicro.com/	芯片原厂	功率器件与 IDM 制造
+135	上海贝岭	https://www.belling.com.cn/	芯片原厂	电表计量与模拟器件
+136	复旦微电子	https://www.fmsh.com/	芯片原厂	国产 FPGA 与安全芯片
+137	瑞芯微 Rockchip	https://www.rock-chips.com/	芯片原厂	RK 系列应用处理器，资料与社区活跃
+138	全志科技 Allwinner	https://www.allwinnertech.com/	芯片原厂	视频与平板 SoC
+139	海思 HiSilicon	https://www.hisilicon.com/	芯片原厂	通信与多媒体芯片，资料需授权
+140	澜起科技 Montage	https://www.montage-tech.com/	芯片原厂	DDR 内存接口芯片
+141	龙芯中科	https://www.loongson.cn/	芯片原厂	自主指令集 CPU
+142	飞腾 Phytium	https://www.phytium.com.cn/	芯片原厂	ARM 架构服务器与桌面 CPU
+143	兆芯 Zhaoxin	https://www.zhaoxin.com/	芯片原厂	x86 兼容处理器
+144	海光 Hygon	https://www.hygon.cn/	芯片原厂	服务器级处理器
+145	艾为电子 Awinic	https://www.awinic.com/	芯片原厂	音频功放与模拟开关
+146	晶丰明源 BPS	https://www.bpsemi.com/	芯片原厂	LED 驱动与电源管理
+147	明微电子	https://www.chinaasic.com/	芯片原厂	LED 显示驱动芯片
+148	扬杰科技	https://www.21yangjie.com/	芯片原厂	二极管与功率器件
+149	捷捷微电	https://www.jjwdz.com/	芯片原厂	晶闸管与保护器件
+150	东微半导	https://www.orientalsemi.com/	芯片原厂	高压超结 MOSFET
+151	斯达半导	http://www.starpower.com.cn/	芯片原厂	IGBT 模块主力
+152	宏微科技	https://www.macmicst.com/	芯片原厂	IGBT 与功率模块
+153	基本半导体	https://www.basicsemi.com/	芯片原厂	碳化硅器件与模块
+154	三安集成	https://www.sanan-ic.com/	芯片原厂	GaN 与化合物半导体代工
+155	天岳先进	https://www.sicc.cc/	芯片原厂	碳化硅衬底材料
+156	天科合达	https://www.tankeblue.com/	芯片原厂	碳化硅单晶与衬底
+157	英诺赛科 Innoscience	https://www.innoscience.com/	芯片原厂	GaN 功率器件 IDM
+158	纳微半导体 Navitas	https://www.navitassemi.com/	芯片原厂	GaN 快充与功率方案
+159	长电科技 JCET	https://www.jcetglobal.com/	芯片原厂	封测龙头，先进封装
+160	通富微电	https://www.tfme.com/	芯片原厂	封测与倒装工艺
+161	中芯国际 SMIC	https://www.smics.com/	芯片原厂	晶圆代工，工艺节点与 PDK
+162	晶合集成 Nexchip	https://www.nexchip.com.cn/	芯片原厂	显示驱动芯片代工
+163	北方华创	https://www.naura.com/	芯片原厂	刻蚀、薄膜与炉管设备
+164	中微公司 AMEC	https://www.amec-inc.com/	芯片原厂	刻蚀与 MOCVD 设备
+165	拓荆科技 Piotech	https://www.piotech.cn/	芯片原厂	PECVD 与薄膜沉积设备
+166	华海清科	https://www.hwatsing.com/	芯片原厂	化学机械抛光设备
+167	上海新阳	https://www.sinyang.com.cn/	芯片原厂	电子化学品与光刻胶
+168	安集科技	https://www.anjimicro.com/	芯片原厂	CMP 抛光液
+169	沪硅产业	https://www.nsig.com/	芯片原厂	大硅片衬底
+170	立昂微	https://www.li-on.com/	芯片原厂	硅片与功率器件
+171	有研新材	http://www.griam.cn/	芯片原厂	靶材与稀有金属材料
+172	华为	https://www.huawei.com/	芯片原厂	通信设备与计算平台
+173	中兴通讯	https://www.zte.com.cn/	芯片原厂	通信设备与 5G 方案
+174	恒烁半导体 Zbit	https://www.zbitsemi.com/	芯片原厂	NOR Flash 与存算一体
+175	聚辰半导体 Giantec	https://www.giantec-semi.com/	芯片原厂	EEPROM 与存储芯片
+176	芯原股份 VeriSilicon	https://www.verisilicon.com/	芯片原厂	IP 授权与芯片设计服务
+177	芯动科技 Innosilicon	https://www.innosilicon.com/	芯片原厂	高速接口 IP 与定制芯片
+178	寒武纪 Cambricon	https://www.cambricon.com/	芯片原厂	AI 训练与推理芯片
+179	黑芝麻智能	https://www.blacksesame.com.cn/	芯片原厂	车规自动驾驶芯片
+180	云天励飞	https://www.intellif.com/	芯片原厂	视觉 AI 芯片与算法
+181	商汤科技	https://www.sensetime.com/	芯片原厂	视觉 AI 算法与平台
+182	旷视科技 Megvii	https://www.megvii.com/	芯片原厂	视觉算法与边缘方案
+183	科大讯飞	https://www.iflytek.com/	芯片原厂	语音识别与离线语音方案
+184	思必驰 AISpeech	https://www.aispeech.com/	芯片原厂	离线语音芯片与方案
+185	环旭电子 USI	https://www.usiglobal.com/	芯片原厂	SiP 模组与 EMS 制造
+186	闻泰科技 Wingtech	https://www.wingtech.com/	芯片原厂	手机 ODM 与半导体业务
+187	华勤技术 Huaqin	https://www.huaqin.com/	芯片原厂	智能硬件 ODM
+188	龙旗科技 Longcheer	https://www.longcheer.com/	芯片原厂	手机与智能硬件 ODM
+189	天珑移动 Tinno	https://www.tinno.com/	芯片原厂	手机 ODM 与海外品牌
+190	传音控股 Transsion	https://www.transsion.com/	芯片原厂	新兴市场手机品牌
+191	Nisshinbo Micro Devices	https://www.nisshinbo-microdevices.co.jp/	芯片原厂	低功耗电源与运放
+192	Torex	https://www.torexsemi.com/	芯片原厂	超低功耗 LDO 与 DC-DC
+193	Alpha & Omega AOS	https://www.aosmd.com/	芯片原厂	MOSFET 与功率器件
+194	Sinopower	https://www.sinopowersemi.com/	芯片原厂	MOSFET 与电源器件
+195	Niko-Sem	https://www.niko-sem.com/	芯片原厂	中低压 MOSFET
+196	Excelliance MOS	https://www.excelliancemos.com/	芯片原厂	MOSFET 与电源方案
+197	通嘉 Leadtrend	https://www.leadtrend.com.tw/	芯片原厂	AC-DC 与电源管理
+198	昂宝 On-Bright	https://www.on-bright.com/	芯片原厂	AC-DC 与快充协议
+199	天钰 Fitipower	https://www.fitipower.com/	芯片原厂	电源管理与显示驱动
+200	致新 GMT	https://www.gmt.com.tw/	芯片原厂	LDO 与电源管理
+201	茂达 Anpec	https://www.anpec.com.tw/	芯片原厂	电源与马达驱动
+202	奇景 Himax	https://www.himax.com.tw/	芯片原厂	显示驱动与影像芯片
+203	矽创 Sitronix	https://www.sitronix.com.tw/	芯片原厂	小尺寸显示驱动
+204	瑞鼎 Raydium	https://www.rad-ic.com/	芯片原厂	OLED 与 LCD 驱动
+205	松翰 Sonix	https://www.sonix.com.tw/	芯片原厂	语音与消费类 MCU
+206	新唐 Nuvoton	https://www.nuvoton.com/	芯片原厂	NuMicro MCU 与 BMC
+207	应广 Padauk	http://www.padauk.com.tw/	芯片原厂	超低成本小 MCU
+208	笙泉 Megawin	https://www.megawin.com.tw/	芯片原厂	8051 兼容 MCU
+209	Ambiq	https://ambiq.com/	芯片原厂	亚阈值超低功耗 MCU
+210	Maxim（ADI）	https://www.maximintegrated.com/	芯片原厂	模拟与接口芯片，手册详尽
+211	Zilog	https://www.zilog.com/	芯片原厂	Z80 等经典器件（属 Littelfuse）
+212	苏州固锝 Good-Ark	https://www.goodark.com/	芯片原厂	二极管与整流器件
+213	华微电子	https://www.hwdz.com.cn/	芯片原厂	功率半导体与分立器件
+214	晶方科技	https://www.wlcsp.com/	芯片原厂	晶圆级封装与传感器封装
+215	汇川技术	https://www.inovance.com/	芯片原厂	伺服与变频器，方案资料多
+216	英威腾	https://www.invt.com/	芯片原厂	变频器与工控产品
+217	Microchip 中文	https://www.microchip.com.cn/	芯片原厂	Microchip 中文站与选型
+218	NXP 中文	https://www.nxp.com.cn/	芯片原厂	NXP 中文站与文档
+219	Infineon 中文	https://www.infineon.cn/	芯片原厂	英飞凌中文站
+220	TI 中文	https://www.ti.com.cn/	芯片原厂	TI 中文站，手册与工具
+221	ADI 中文	https://www.analog.com/cn/	芯片原厂	ADI 中文资料入口
+222	Renesas 中文	https://www.renesas.cn/	芯片原厂	瑞萨中文站
+223	Espressif 中文	https://www.espressif.com.cn/	芯片原厂	乐鑫中文站与文档
+224	Nordic 中文	https://www.nordicsemi.cn/	芯片原厂	Nordic 中文站
+225	ROHM 中文	https://www.rohm.com.cn/	芯片原厂	罗姆中文站与选型
+226	onsemi 中文	https://www.onsemi.cn/	芯片原厂	安森美中文站
+227	Nexperia 中文	https://www.nexperia.cn/	芯片原厂	安世中文站
+228	中国电科 CETC	https://www.cetc.com.cn/	芯片原厂	军工电子与系统集成
+229	中国电子 CEC	https://www.cec.com.cn/	芯片原厂	电子信息产业集团
+230	赛元微	https://www.sinomcu.com/	芯片原厂	触控与低成本 MCU
+231	峰岹科技	https://www.fortiortech.com/	芯片原厂	电机驱动与 FOC 方案
+232	集创北方	https://www.chiponeic.com/	芯片原厂	显示驱动与触控一体化
+233	佰维存储	https://www.biwin.com/	芯片原厂	存储模组与 SiP 封装
+234	TI WEBENCH	https://webench.ti.com/	EDA仿真	电源方案在线生成，出原理图与BOM
+235	TI TINA-TI	https://www.ti.com/tool/TINA-TI	EDA仿真	免费模拟电路仿真，模型丰富
+236	LTspice	https://www.analog.com/ltspice	EDA仿真	免费且快，电源与运放仿真行业标准
+237	KiCad	https://www.kicad.org/	EDA仿真	开源 EDA，个人与中小企业首选
+238	Altium	https://www.altium.com/	EDA仿真	商业 EDA 主流，规则与高速设计强
+239	Altium 中国	https://www.altium.com.cn/	EDA仿真	Altium 中文站，培训与资源
+240	Siemens EDA	https://eda.sw.siemens.com/	EDA仿真	原 Mentor，Xpedition 与 PADS
+241	立创EDA	https://lceda.cn/	EDA仿真	国产在线 EDA，配立创商城与打样
+242	EasyEDA	https://easyeda.com/	EDA仿真	立创 EDA 国际站
+243	Xyce	https://xyce.sandia.gov/	EDA仿真	并行 SPICE，适合大规模电路
+244	OpenModelica	https://openmodelica.org/	EDA仿真	多物理建模，系统级仿真
+245	Verilator	https://www.verilator.org/	EDA仿真	高速 Verilog 仿真，可生成 C++ 模型
+246	Yosys	https://yosyshq.net/yosys/	EDA仿真	开源综合工具，FPGA 流程核心
+247	OpenROAD	https://openroad.readthedocs.io/	EDA仿真	开源 RTL 到 GDS 流程
+248	Magic VLSI	http://opencircuitdesign.com/magic/	EDA仿真	版图编辑与提取，教学常用
+249	PySpice	https://pyspice.fabrice-salvaire.fr/	EDA仿真	Python 调 ngspice，便于自动化
+250	Ansys	https://www.ansys.com/	EDA仿真	结构、热、电磁一站式仿真
+251	COMSOL	https://www.comsol.com/	EDA仿真	多物理场耦合仿真
+252	Proteus	https://www.labcenter.com/	EDA仿真	单片机协同仿真，教学与验证常用
+253	NI Multisim	https://www.ni.com/	EDA仿真	教学与模拟仿真，仪器联动
+254	Micro-Cap	https://www.spectrum-soft.com/	EDA仿真	已免费，模拟与开关电源仿真强
+255	SIMetrix	https://www.simetrix.co.uk/	EDA仿真	开关电源仿真收敛性好
+256	PLECS	https://www.plexim.com/	EDA仿真	电力电子与热耦合仿真
+257	Falstad 电路仿真	https://www.falstad.com/circuit/	EDA仿真	浏览器即时仿真，讲原理很方便
+258	CircuitLab	https://www.circuitlab.com/	EDA仿真	在线画图加仿真，分享方便
+259	Tinkercad Circuits	https://www.tinkercad.com/	EDA仿真	Arduino 仿真入门，教学友好
+260	Wokwi	https://wokwi.com/	EDA仿真	在线仿真 ESP32/Arduino/STM32
+261	SimulIDE	https://simulide.com/	EDA仿真	轻量 MCU 与模拟混合仿真
+262	QEMU	https://www.qemu.org/	EDA仿真	整机模拟，嵌入式调试常用
+263	OpenCores	https://opencores.org/	EDA仿真	开源 IP 核仓库
+264	LibreCores	https://www.librecores.org/	EDA仿真	开源 RTL 项目索引
+265	华大九天 Empyrean	https://www.empyrean.com.cn/	EDA仿真	国产 EDA，模拟与平板显示
+266	概伦电子 Primarius	https://www.primarius-tech.com/	EDA仿真	器件建模与电路仿真
+267	广立微 Semitronix	https://www.semitronix.com/	EDA仿真	良率分析与测试芯片
+268	芯华章 X-Epic	https://www.x-epic.com/	EDA仿真	数字验证 EDA 工具
+269	思尔芯 S2C	https://www.s2cinc.com/	EDA仿真	FPGA 原型验证平台
+270	芯和半导体 Xpeedic	https://www.xpeedic.com/	EDA仿真	国产 SI/PI 与封装仿真
+271	KiCad 符号库	https://gitlab.com/kicad/libraries/kicad-symbols	EDA仿真	KiCad 官方符号库源码
+272	KiCad 封装库	https://gitlab.com/kicad/libraries/kicad-footprints	EDA仿真	KiCad 官方封装库源码
+273	LibrePCB	https://librepcb.org/	EDA仿真	开源 EDA，库管理理念好
+274	Horizon EDA	https://horizon-eda.org/	EDA仿真	现代开源 EDA，交互流畅
+275	芯愿景 Cellix	http://www.cellixsoft.com/	EDA仿真	芯片分析与知识产权服务
+276	KiCad 官方文档	https://docs.kicad.org/	EDA仿真	KiCad 官方使用手册
+277	Altium 官方文档	https://www.altium.com/documentation	EDA仿真	Altium Designer 官方文档
+278	Siemens 文档中心	https://support.sw.siemens.com/	EDA仿真	PADS/Xpedition 支持文档
+279	Ansys 资源库	https://www.ansys.com/resource-center	EDA仿真	仿真案例与白皮书
+280	COMSOL 案例库	https://www.comsol.com/models	EDA仿真	多物理场仿真模型下载
+281	嘉立创 JLCPCB	https://jlcpcb.com/	PCB制造	打样白菜价，海外用户多
+282	嘉立创（中文）	https://www.jlc.com/	PCB制造	下单、SMT 与钢网一站
+283	PCBWay	https://www.pcbway.com/	PCB制造	工艺覆盖广，特殊板可选
+284	Seeed Fusion	https://www.seeedstudio.com/fusion.html	PCB制造	打样加小批量，开源项目友好
+285	OSH Park	https://oshpark.com/	PCB制造	美国本土打样，品质稳定
+286	华秋 PCB	https://www.hqpcb.com/	PCB制造	华秋打样与 PCBA 一体
+287	Sierra Circuits	https://www.protoexpress.com/	PCB制造	高多层与高可靠板，DFM 资料好
+288	Advanced Circuits	https://www.4pcb.com/	PCB制造	美国快交打样
+289	MacroFab	https://www.macrofab.com/	PCB制造	在线 PCBA，适合小批量量产
+290	PCBgogo	https://www.pcbgogo.com/	PCB制造	打样与小批量性价比高
+291	ALLPCB	https://www.allpcb.com/	PCB制造	快速打样与小批量
+292	PCBCart	https://www.pcbcart.com/	PCB制造	小批量与多层板，外贸客户多
+293	Imagineering	https://www.pcbnet.com/	PCB制造	美国快交打样
+294	WellPCB	https://www.wellpcb.com/	PCB制造	多层板与外贸订单
+295	Tempo Automation	https://www.tempoautomation.com/	PCB制造	美国快速 PCBA
+296	Voltera	https://www.voltera.io/	PCB制造	桌面快速制板，验证用
+297	LPKF	https://www.lpkf.com/	PCB制造	激光直接成型与实验室制板
+298	金百泽	https://www.kingbrother.com/	PCB制造	快件与小批量，工程服务
+299	崇达技术	https://www.suntakpcb.com/	PCB制造	中大批量多层板
+300	景旺电子	https://www.kinwong.com/	PCB制造	FPC 与刚挠结合板
+301	生益科技	http://www.shengyi.com/	PCB制造	覆铜板材料，选材参数可查
+302	Isola	https://www.isola-group.com/	PCB制造	高频与高速板材
+303	Rogers	https://rogerscorp.com/	PCB制造	射频高频板材标杆
+304	NextPCB	https://www.nextpcb.com/	PCB制造	打样与 PCBA，海外订单多
+305	PCB Power	https://www.pcbpower.com/	PCB制造	印度打样与小批量
+306	顺易捷	https://www.syjpcb.com/	PCB制造	深圳打样快交
+307	兴森快捷	https://www.chinafastprint.com/	PCB制造	样板与小批量快件
+308	奥士康	https://www.askpcb.com/	PCB制造	中大批量多层板
+309	胜宏科技	https://www.shpcb.com/	PCB制造	HDI 与高密度板
+310	博敏电子	https://www.bominelec.com/	PCB制造	HDI 与 FPC
+311	深联电路	http://www.slpcb.com/	PCB制造	多层与 HDI 批量板
+312	明阳电路	https://www.sunshinepcb.com/	PCB制造	多层板与海外订单
+313	依顿电子	https://www.ellingtonpcb.com/	PCB制造	汽车与多层板
+314	中京电子	https://www.ceepcb.com/	PCB制造	HDI 与 FPC
+315	超声电子	https://www.gd-goworld.com/	PCB制造	PCB 与显示器件
+316	华秋 DFM	https://dfm.elecfans.com/	PCB制造	PCB 可制造性检查，免费
+317	建滔集团 Kingboard	https://www.kingboard.com/	PCB制造	覆铜板与 PCB 材料
+318	华正新材	https://www.wazam.com.cn/	PCB制造	覆铜板与复合材料
+319	金安国纪	http://www.goldenmax.cn/	PCB制造	覆铜板制造
+320	嘉元科技	https://www.jtcopper.com/	PCB制造	高性能电子铜箔
+321	捷多邦	https://www.jdbpcb.com/	PCB制造	快板打样，交期短
+322	一博科技	https://www.edadoc.com/	PCB制造	高速 PCB 设计与仿真服务
+323	立创开源硬件平台	https://oshwhub.com/	开源硬件	开源工程与 PCB 项目分享，可直接复用
+324	SparkFun	https://www.sparkfun.com/	开源硬件	模块加教程加开源资料，学习友好
+325	Adafruit	https://www.adafruit.com/	开源硬件	模块与大量高质量教程和库
+326	Seeed Studio	https://www.seeedstudio.com/	开源硬件	深圳创客硬件，Grove 生态与方案
+327	DFRobot	https://www.dfrobot.com/	开源硬件	国内创客与教育硬件
+328	Pololu	https://www.pololu.com/	开源硬件	电机驱动与机器人模块，资料细
+329	Arduino	https://www.arduino.cc/	开源硬件	入门首选，库与例程生态巨大
+330	BeagleBoard	https://www.beagleboard.org/	开源硬件	完全开源的开发板与文档
+331	micro:bit	https://microbit.org/	开源硬件	青少年编程与硬件入门
+332	微雪 Waveshare	https://www.waveshare.com/	开源硬件	树莓派与显示模块，资料齐全
+333	微雪中文	https://www.waveshare.net/	开源硬件	微雪中文站，wiki 资料多
+334	友善之臂 FriendlyARM	http://www.arm9.net/	开源硬件	ARM 开发板与核心板
+335	正点原子	https://www.alientek.com/	开源硬件	STM32/FPGA 开发板与教程
+336	安信可 Ai-Thinker	https://www.ai-thinker.com/	开源硬件	WiFi 模组与 ESP 系列模块
+337	合宙 Luat	https://www.openluat.com/	开源硬件	蜂窝模组与 LuatOS 生态
+338	机智云	https://www.gizwits.com/	开源硬件	物联网云平台与模组方案
+339	Hackaday.io	https://hackaday.io/	开源硬件	项目托管与开发日志，可看完整过程
+340	PJRC / Teensy	https://www.pjrc.com/	开源硬件	Teensy 开发板与音频/USB 库
+341	Parallax	https://www.parallax.com/	开源硬件	教育机器人与开发板
+342	Arduino Project Hub	https://projecthub.arduino.cc/	开源硬件	官方项目库，含接线与代码
+343	Home Assistant	https://www.home-assistant.io/	开源硬件	智能家居平台，设备接入参考
+344	ESPHome	https://esphome.io/	开源硬件	YAML 配置生成 ESP 固件
+345	Tasmota	https://tasmota.github.io/docs/	开源硬件	ESP 设备开源固件
+346	Node-RED	https://nodered.org/	开源硬件	可视化数据流编排
+347	Open Source Hardware Association	https://www.oshwa.org/	开源硬件	开源硬件认证与规范
+348	Open Source Ecology	https://www.opensourceecology.org/	开源硬件	开源工业机械项目
+349	STM32 Wiki	https://wiki.st.com/stm32mcu	嵌入式	STM32 外设与例程的官方 wiki
+350	Microchip 在线文档	https://onlinedocs.microchip.com/	嵌入式	器件手册与勘误在线检索
+351	ESP-IDF 文档	https://docs.espressif.com/	嵌入式	官方开发文档，中文同步较全
+352	乐鑫组件库	https://components.espressif.com/	嵌入式	ESP-IDF 官方组件注册表
+353	PlatformIO	https://platformio.org/	嵌入式	统一多平台构建与库管理
+354	RT-Thread	https://www.rt-thread.org/	嵌入式	国产 RTOS，组件与文档完善
+355	Zephyr	https://zephyrproject.org/	嵌入式	Linux 基金会 RTOS，驱动模型规范
+356	FreeRTOS	https://www.freertos.org/	嵌入式	最广泛使用的免费 RTOS
+357	Apache NuttX	https://nuttx.apache.org/	嵌入式	POSIX 兼容 RTOS，适合复杂应用
+358	RISC-V 基金会	https://riscv.org/	嵌入式	指令集规范与生态入口
+359	STM32CubeMX	https://www.st.com/en/development-tools/stm32cubemx.html	嵌入式	引脚与时钟配置，一键生成初始化代码
+360	STM32CubeIDE	https://www.st.com/en/development-tools/stm32cubeide.html	嵌入式	ST 官方免费 IDE，集成 CubeMX
+361	Keil MDK	https://www.keil.com/	嵌入式	ARM 传统 IDE，调试器生态成熟
+362	IAR Embedded Workbench	https://www.iar.com/	嵌入式	优化强，车规与工业常用
+363	MPLAB X IDE	https://www.microchip.com/en-us/development-tools-tools-and-software/mplab-x-ide	嵌入式	PIC 与 AVR 官方 IDE
+364	MPLAB XC 编译器	https://www.microchip.com/en-us/development-tools-tools-and-software/mplab-xc-compilers	嵌入式	PIC 编译器，有免费优化等级
+365	Arduino IDE	https://www.arduino.cc/en/software	嵌入式	入门最快，库管理方便
+366	LVGL	https://lvgl.io/	嵌入式	嵌入式 GUI 事实标准，控件丰富
+367	lwIP	https://savannah.nongnu.org/projects/lwip/	嵌入式	嵌入式 TCP/IP 协议栈首选
+368	mbedTLS	https://www.trustedfirmware.org/projects/mbed-tls/	嵌入式	嵌入式 TLS 与加密库
+369	wolfSSL	https://www.wolfssl.com/	嵌入式	轻量 TLS，认证支持好
+370	OpenOCD	https://openocd.org/	嵌入式	开源调试与烧录，配合 GDB
+371	pyOCD	https://pyocd.io/	嵌入式	Python 调试与烧录，易自动化
+372	Black Magic Probe	https://black-magic.org/	嵌入式	开源调试器，直接支持 GDB
+373	probe-rs	https://probe.rs/	嵌入式	Rust 生态调试与烧录工具
+374	Buildroot	https://buildroot.org/	嵌入式	快速生成嵌入式 Linux 镜像
+375	Yocto	https://www.yoctoproject.org/	嵌入式	定制化 Linux 发行版构建
+376	OpenWrt	https://openwrt.org/	嵌入式	路由与网关固件，驱动资料多
+377	Linux 内核	https://www.kernel.org/	嵌入式	内核源码与文档入口
+378	Devicetree	https://www.devicetree.org/	嵌入式	设备树规范与绑定文档
+379	U-Boot	https://u-boot.org/	嵌入式	主流引导程序，板级移植参考
+380	BusyBox	https://busybox.net/	嵌入式	嵌入式精简命令集
+381	OpenBLT	https://www.feaser.com/openblt/	嵌入式	开源 bootloader，支持多平台
+382	MCUboot	https://mcuboot.com/	嵌入式	安全启动与固件升级
+383	Trusted Firmware	https://www.trustedfirmware.org/	嵌入式	安全固件与可信启动
+384	PlatformIO Registry	https://registry.platformio.org/	嵌入式	嵌入式库与平台索引
+385	研华 Advantech	https://www.advantech.com/	嵌入式	工控机与数据采集模块
+386	研祥 EVOC	https://www.evoc.com/	嵌入式	加固与工业计算机
+387	Microchip 开发者帮助	https://developerhelp.microchip.com/	嵌入式	PIC/AVR 外设与代码示例
+388	Embedded.com	https://www.embedded.com/	嵌入式	嵌入式软件与系统设计
+389	Digi-Key 论坛	https://forum.digikey.com/	社区论坛	官方技术论坛，可问选型与工具问题
+390	TI E2E 社区	https://e2e.ti.com/	社区论坛	官方论坛，原厂工程师直接回复
+391	ADI EngineerZone	https://ez.analog.com/	社区论坛	官方社区，模拟与电源问题解答质量高
+392	ST 社区	https://community.st.com/	社区论坛	STM32 问题首选，官方与高手都在
+393	Microchip 论坛	https://forum.microchip.com/	社区论坛	老牌官方论坛，8 位机问题答案多
+394	乐鑫论坛	https://bbs.espressif.com/	社区论坛	中文官方论坛，问题响应快
+395	Silabs 社区	https://community.silabs.com/	社区论坛	官方社区，Zigbee/BLE 问题集中
+396	KiCad 论坛	https://forum.kicad.info/	社区论坛	KiCad 官方论坛，封装与规则问题好问
+397	Siemens 社区	https://community.sw.siemens.com/	社区论坛	官方社区，PADS/Xpedition 问答
+398	Arduino 论坛	https://forum.arduino.cc/	社区论坛	入门问题几乎都能搜到答案
+399	PlatformIO 社区	https://community.platformio.org/	社区论坛	工具链与库问题问答
+400	树莓派实验室	https://shumeipai.nxez.com/	社区论坛	中文树莓派教程与项目
+401	野火论坛	https://www.firebbs.cn/	社区论坛	STM32 与 FPGA 教学资料丰富
+402	ESP32 社区	https://esp32.com/	社区论坛	ESP32 第三方社区，实战问题多
+403	Arm 开发者社区	https://community.arm.com/	社区论坛	ARM 架构与工具问题官方社区
+404	LVGL 论坛	https://forum.lvgl.io/	社区论坛	界面移植与绘图问题问答
+405	EEVblog	https://www.eevblog.com/	社区论坛	Dave 的博客，仪器拆解与评测权威
+406	EEVblog 论坛	https://www.eevblog.com/forum/	社区论坛	全球最活跃电子论坛之一，回复质量高
+407	AVRFreaks	https://www.avrfreaks.net/	社区论坛	AVR 老牌社区，底层问题深
+408	EEWORLD 论坛	https://bbs.eeworld.com.cn/	社区论坛	开发板评测与资料分享活跃
+409	电子发烧友论坛	https://bbs.elecfans.com/	社区论坛	中文电子论坛，附件资源多
+410	21ic 论坛	https://bbs.21ic.com/	社区论坛	国产芯片与方案讨论集中
+411	数码之家	https://www.mydigit.cn/	社区论坛	拆机与维修实录，看工艺很有用
+412	硬汉嵌入式论坛	https://www.armbbs.cn/	社区论坛	STM32/H7 与 RTOS 教程扎实
+413	正点原子论坛	https://www.openedv.com/	社区论坛	配套开发板的问答与例程
+414	51黑电子论坛	http://www.51hei.com/bbs/	社区论坛	单片机入门资料与源码多
+415	HelloCQ 无线电	https://www.hellocq.net/	社区论坛	业余无线电与射频实践
+416	ROS 社区	https://discourse.ros.org/	社区论坛	机器人系统与驱动开发问答
+417	Elektroda	https://www.elektroda.com/	社区论坛	东欧大型电子维修与技术论坛
+418	Teensy 论坛	https://forum.pjrc.com/	社区论坛	Teensy 底层问题回答质量高
+419	工控论坛	https://bbs.gongkong.com/	社区论坛	PLC 与工控现场问题
+420	Microchip 论坛（中文）	https://www.microchip.com.cn/community/	社区论坛	Microchip 中文社区
+421	德州仪器中文论坛	https://e2echina.ti.com/	社区论坛	TI 中文官方论坛，回复快
+422	极术社区	https://aijishu.com/	社区论坛	嵌入式与 AI 技术社区
+423	开源硬件社区 OSHWHub 问答	https://oshwhub.com/explore	社区论坛	开源 PCB 工程浏览
+424	EEWeb	https://www.eeweb.com/	社区论坛	工程师社区与设计文章
+425	知乎	https://www.zhihu.com/	技术问答	行业经验与选型讨论，注意甄别
+426	CSDN	https://www.csdn.net/	技术问答	踩坑记录多，质量参差需核对
+427	博客园	https://www.cnblogs.com/	技术问答	老牌技术博客，深度文章较多
+428	开源中国	https://www.oschina.net/	技术问答	开源项目与国产软件资讯
+429	掘金	https://juejin.cn/	技术问答	工具与上位机开发文章
+430	SegmentFault	https://segmentfault.com/	技术问答	编程问答，脚本与自动化有用
+431	arXiv	https://arxiv.org/	技术问答	最新预印本，算法与器件研究
+432	Semantic Scholar	https://www.semanticscholar.org/	技术问答	语义检索与引用关系分析
+433	中国知网 CNKI	https://www.cnki.net/	技术问答	中文期刊与学位论文
+434	万方数据	https://www.wanfangdata.com.cn/	技术问答	期刊、标准与专利检索
+435	维普	https://www.cqvip.com/	技术问答	中文期刊检索补充
+436	IEEE Xplore	https://ieeexplore.ieee.org/	技术问答	电子与电气领域权威文献库
+437	SpringerLink	https://link.springer.com/	技术问答	工程手册与专著电子版
+438	MDPI	https://www.mdpi.com/	技术问答	开放获取期刊，可免费读全文
+439	InfoQ 中文	https://www.infoq.cn/	技术问答	工程实践与架构文章
+440	阿里云开发者社区	https://developer.aliyun.com/	技术问答	云与 IoT 开发文档与案例
+441	华为开发者社区	https://developer.huawei.com/	技术问答	鸿蒙与端侧开发资料
+442	腾讯云开发者社区	https://cloud.tencent.com/developer	技术问答	云服务与开发实践
+443	51CTO	https://www.51cto.com/	技术问答	运维与网络技术文章
+444	Sandia 技术报告	https://www.osti.gov/	技术问答	OSTI 科技报告库，含可靠性研究
+445	SegmentFault 问答	https://segmentfault.com/questions	技术问答	编程问题检索
+446	百度学术	https://xueshu.baidu.com/	技术问答	跨库论文检索与引用
+447	TI 培训中心	https://training.ti.com/	学习教程	免费系统课程，电源与信号链讲得细
+448	Instructables	https://www.instructables.com/	学习教程	图文步骤教程，适合快速复刻
+449	51黑教程	http://www.51hei.com/	学习教程	51/STM32 入门教程合集
+450	Khan Academy	https://www.khanacademy.org/	学习教程	数学与电路基础补课，讲解循序渐进
+451	MIT OpenCourseWare	https://ocw.mit.edu/	学习教程	MIT 电子与信号课程全套资料
+452	Coursera	https://www.coursera.org/	学习教程	系统课程，含硬件与嵌入式方向
+453	edX	https://www.edx.org/	学习教程	名校公开课，可免费旁听
+454	Nand2Tetris	https://www.nand2tetris.org/	学习教程	从与非门造到操作系统，理解底层
+455	Electronics Tutorials	https://www.electronics-tutorials.ws/	学习教程	基础电路公式与概念速查
+456	SparkFun Learn	https://learn.sparkfun.com/	学习教程	模块用法与原理讲得清楚
+457	Adafruit Learn	https://learn.adafruit.com/	学习教程	图文教程质量高，含完整代码
+458	中国大学MOOC	https://www.icourse163.org/	学习教程	国内高校电子课程，系统性强
+459	学堂在线	https://www.xuetangx.com/	学习教程	清华等高校课程，含电路与信号
+460	哔哩哔哩	https://www.bilibili.com/	学习教程	硬件与嵌入式教学视频最集中
+461	慕课网	https://www.imooc.com/	学习教程	上位机与工具类编程课程
+462	菜鸟教程	https://www.runoob.com/	学习教程	语言与工具语法速查
+463	W3School	https://www.w3schools.com/	学习教程	语法速查，做上位机与网页工具常用
+464	GeoGebra	https://www.geogebra.org/	学习教程	函数与几何可视化，讲原理好用
+465	3Blue1Brown	https://www.3blue1brown.com/	学习教程	用动画建立数学直觉，信号处理有益
+466	硬件十万个为什么	https://www.hw100k.com/	学习教程	硬件设计问答与经验帖
+467	全国大学生电子设计竞赛	https://www.nuedc-training.com.cn/	学习教程	电赛题目与培训资料
+468	蓝桥杯	https://www.lanqiao.cn/	学习教程	嵌入式与编程赛道，练习题库
+469	电子科技大学	https://www.uestc.edu.cn/	学习教程	电子类课程与实验室资源
+470	西安电子科技大学	https://www.xidian.edu.cn/	学习教程	电子信息与雷达方向强
+471	清华大学	https://www.tsinghua.edu.cn/	学习教程	微电子与集成电路研究资源
+472	东南大学	https://www.seu.edu.cn/	学习教程	射频与毫米波方向强
+473	上海交通大学	https://www.sjtu.edu.cn/	学习教程	微电子与集成系统
+474	浙江大学	https://www.zju.edu.cn/	学习教程	电力电子与集成技术
+475	哈尔滨工业大学	https://www.hit.edu.cn/	学习教程	航天与高可靠电子
+476	华中科技大学	https://www.hust.edu.cn/	学习教程	光电与微电子
+477	中科院微电子所	http://www.ime.cas.cn/	学习教程	工艺与器件研究，论文与设备资料
+478	中科院半导体所	http://www.semi.cas.cn/	学习教程	半导体材料与器件研究
+479	GeeksforGeeks	https://www.geeksforgeeks.org/	学习教程	算法与语言教程，示例多
+480	Tutorialspoint	https://www.tutorialspoint.com/	学习教程	各类技术速查教程
+481	OpenStax	https://openstax.org/	学习教程	免费大学教材，物理与电路
+482	LibreTexts	https://libretexts.org/	学习教程	开源教材库，工程学科齐全
+483	Circuit Digest	https://circuitdigest.com/	学习教程	电路项目与嵌入式教程
+484	Electronics Hub	https://www.electronicshub.org/	学习教程	基础电路与项目教程
+485	Electrical Technology	https://www.electricaltechnology.org/	学习教程	电气与电子基础，公式多
+486	Circuits Today	https://www.circuitstoday.com/	学习教程	经典电路与项目文章
+487	ElecCircuit	https://www.eleccircuit.com/	学习教程	简单电路与电源项目
+488	电子发烧友学院	https://www.moore8.com/	学习教程	硬件与嵌入式付费课程
+489	云知光	https://www.elicht.com/	学习教程	LED 照明设计与光学课程
+490	Hackaday	https://hackaday.com/	资讯媒体	硬件黑客与开源项目日报
+491	电子工程世界 EEWORLD	https://www.eeworld.com.cn/	资讯媒体	国内老牌电子媒体，方案文章多
+492	21ic 中国电子网	https://www.21ic.com/	资讯媒体	老牌技术媒体，应用笔记多
+493	我爱研发网	https://www.52rd.com/	资讯媒体	硬件研发与供应链资讯
+494	与非网	https://www.eefocus.com/	资讯媒体	芯片与方案评测，产业分析
+495	电子产品世界	https://www.eepw.com.cn/	资讯媒体	方案文章与新品报道
+496	Elektor	https://www.elektor.com/	资讯媒体	老牌电子杂志，项目含完整资料
+497	EDN	https://www.edn.com/	资讯媒体	设计技巧与工程经验文章
+498	EE Times	https://www.eetimes.com/	资讯媒体	电子产业新闻与深度分析
+499	EEJournal	https://www.eejournal.com/	资讯媒体	器件与工具技术评测
+500	Semiconductor Engineering	https://semiengineering.com/	资讯媒体	半导体工艺与设计深度文章
+501	电子工程专辑	https://www.eet-china.com/	资讯媒体	设计文章与产业新闻
+502	集微网	https://www.laoyaoba.com/	资讯媒体	半导体产业与投融资资讯
+503	量子位	https://www.qbitai.com/	资讯媒体	AI 与边缘计算趋势
+504	机器之心	https://www.jiqizhixin.com/	资讯媒体	AI 技术解读与论文速递
+505	虎嗅	https://www.huxiu.com/	资讯媒体	产业与商业分析
+506	Tom's Hardware	https://www.tomshardware.com/	资讯媒体	硬件评测与拆解
+507	CNX Software	https://www.cnx-software.com/	资讯媒体	开发板与 SoC 情报最及时
+508	国际电子商情	https://www.esmchina.com/	资讯媒体	分销与供应链动态
+509	DigiTimes	https://www.digitimes.com/	资讯媒体	亚洲供应链情报
+510	TrendForce	https://www.trendforce.com/	资讯媒体	存储与面板价格趋势
+511	快科技	https://www.mydrivers.com/	资讯媒体	硬件新品与拆解新闻
+512	IT之家	https://www.ithome.com/	资讯媒体	科技新闻更新快
+513	中关村在线	https://www.zol.com.cn/	资讯媒体	硬件行情与评测
+514	电子技术应用	https://www.chinaaet.com/	资讯媒体	应用方案与设计实例
+515	中国半导体行业协会	http://www.csia.net.cn/	资讯媒体	行业统计与政策信息
+516	中国电子元件行业协会	http://www.ceca.org.cn/	资讯媒体	元件行业标准与统计
+517	深圳市半导体行业协会	https://www.szsia.com/	资讯媒体	深圳半导体产业活动与资讯
+518	高交会 CHTF	https://www.chtf.com/	资讯媒体	高新技术成果交易会
+519	慕尼黑上海电子展	https://www.electronicachina.com.cn/	资讯媒体	国内最重要的电子元器件展
+520	electronica	https://electronica.de/	资讯媒体	全球最大电子元器件展
+521	CES	https://www.ces.tech/	资讯媒体	消费电子与新品风向标
+522	CIOE 光博会	https://www.cioe.cn/	资讯媒体	光电与光通信展
+523	ELEXCON 深圳电子展	https://www.elexcon.com/	资讯媒体	嵌入式与电子元器件展
+524	世界半导体大会	https://www.wsc-china.com/	资讯媒体	半导体产业大会与展览
+525	中国电子信息博览会	https://www.citexpo.org/	资讯媒体	电子信息全产业链展会
+526	IEEE Spectrum	https://spectrum.ieee.org/	资讯媒体	工程技术深度报道与趋势
+527	我爱方案网	https://www.52solution.com/	资讯媒体	方案商与项目外包对接
+528	中国工控网	https://www.gongkong.com/	资讯媒体	工业控制与自动化资讯
+529	中国自动化网	https://www.ca800.com/	资讯媒体	自动化产品与方案
+530	中国LED网	https://www.cnledw.com/	资讯媒体	LED 产业链资讯
+531	盖世汽车	https://auto.gasgoo.com/	资讯媒体	汽车电子与供应链
+532	半导体照明网	https://www.china-led.net/	资讯媒体	半导体照明产业资讯
+533	通信世界	https://www.cww.net.cn/	资讯媒体	通信产业与运营商动态
+534	光通讯网	https://www.c-fol.net/	资讯媒体	光通信与光模块资讯
+535	讯石光通讯	http://www.iccsz.com/	资讯媒体	光通信市场研究
+536	爱范儿	https://www.ifanr.com/	资讯媒体	消费电子与新品
+537	赛迪网	https://www.ccidnet.com/	资讯媒体	ICT 产业与政策资讯
+538	中国电子报	https://www.cena.com.cn/	资讯媒体	电子信息产业官方媒体
+539	至顶网	https://www.zhiding.cn/	资讯媒体	企业 IT 与基础设施
+540	全球半导体观察	https://www.dramx.com/	资讯媒体	存储与半导体价格趋势
+541	闪存市场	https://www.chinaflashmarket.com/	资讯媒体	闪存与存储市场行情
+542	雷峰网	https://www.leiphone.com/	资讯媒体	科技与 AI 产业报道
+543	品玩 PingWest	https://www.pingwest.com/	资讯媒体	科技产品与产业观察
+544	钛媒体	https://www.tmtpost.com/	资讯媒体	科技商业与产业分析
+545	界面新闻	https://www.jiemian.com/	资讯媒体	产业与公司新闻
+546	财联社	https://www.cls.cn/	资讯媒体	产业快讯与公司动态
+547	新浪科技	https://tech.sina.com.cn/	资讯媒体	科技新闻聚合
+548	网易科技	https://tech.163.com/	资讯媒体	科技新闻与专题
+549	腾讯科技	https://tech.qq.com/	资讯媒体	科技产业新闻
+550	OFweek 电子工程网	https://ee.ofweek.com/	资讯媒体	电子工程行业资讯
+551	中国存储网	https://www.chinastor.com/	资讯媒体	存储与数据中心资讯
+552	USPTO	https://www.uspto.gov/	标准认证	美国专利商标局官方检索
+553	全国标准信息公共服务平台	https://std.samr.gov.cn/	标准认证	国标行标状态与替代关系查询
+554	3GPP	https://www.3gpp.org/	标准认证	蜂窝通信规范原文
+555	IPC	https://www.ipc.org/	标准认证	IPC-2221/7351 等设计与封装标准
+556	UL Solutions	https://www.ul.com/	标准认证	安规认证与标准解读
+557	ETSI	https://www.etsi.org/	标准认证	欧洲通信标准，含射频测试规范
+558	USB-IF	https://www.usb.org/	标准认证	USB 规范与认证测试
+559	Wi-Fi Alliance	https://www.wi-fi.org/	标准认证	Wi-Fi 认证与规范
+560	HDMI Licensing	https://www.hdmi.org/	标准认证	HDMI 规范与授权
+561	Ethernet Alliance	https://ethernetalliance.org/	标准认证	以太网技术与互操作测试
+562	MIPI Alliance	https://www.mipi.org/	标准认证	摄像头与显示串行接口规范
+563	ONVIF	https://www.onvif.org/	标准认证	网络视频设备互操作规范
+564	CSA（Zigbee）	https://csa-iot.org/	标准认证	Zigbee 与 Matter 标准主体
+565	Thread Group	https://www.threadgroup.org/	标准认证	Thread 网络协议规范
+566	LoRa Alliance	https://lora-alliance.org/	标准认证	LoRaWAN 规范与认证
+567	欧盟单一市场	https://single-market-economy.ec.europa.eu/	标准认证	CE 标志与欧盟合规要求
+568	RoHS 指令	https://environment.ec.europa.eu/topics/waste-and-recycling/rohs-directive_en	标准认证	有害物质限用要求原文
+569	TÜV	https://www.tuv.com/	标准认证	安规与功能安全认证
+570	SGS	https://www.sgs.com/	标准认证	出口检测与认证服务
+571	Intertek	https://www.intertek.com/	标准认证	ETL 与多国认证
+572	DEKRA	https://www.dekra.com/	标准认证	无线与安全认证
+573	VDE	https://www.vde.com/	标准认证	德国电气安全认证
+574	NIST	https://www.nist.gov/	标准认证	计量与测试方法参考
+575	ASTM	https://www.astm.org/	标准认证	材料与环境试验标准
+576	中国电子学会	https://www.cie.org.cn/	标准认证	电子信息领域学会与标准
+577	中国电工技术学会	https://www.ces.org.cn/	标准认证	电气与电力电子学术活动
+578	中国仪器仪表学会	https://www.cis.org.cn/	标准认证	仪器仪表标准与会议
+579	中国通信学会	https://www.china-cic.cn/	标准认证	通信标准与产业活动
+580	Wireless Power Consortium	https://www.wirelesspowerconsortium.com/	标准认证	Qi 无线充电规范
+581	NFC Forum	https://nfc-forum.org/	标准认证	NFC 标签与读写规范
+582	EMVCo	https://www.emvco.com/	标准认证	支付卡与终端安全规范
+583	GlobalPlatform	https://globalplatform.org/	标准认证	安全元件与 TEE 规范
+584	VITA	https://www.vita.com/	标准认证	VPX 与嵌入式计算标准
+585	NVM Express	https://nvmexpress.org/	标准认证	NVMe 规范与一致性测试
+586	CXL Consortium	https://www.computeexpresslink.org/	标准认证	CXL 高速互连规范
+587	UCIe	https://www.uciexpress.org/	标准认证	Chiplet 互连标准
+588	OIF	https://www.oiforum.com/	标准认证	光互联网论坛规范
+589	GSA	https://www.gsaglobal.org/	标准认证	全球半导体联盟与行业报告
+590	O-RAN Alliance	https://www.o-ran.org/	标准认证	开放无线接入网规范
+591	DECT Forum	https://www.dect.org/	标准认证	DECT 与 ULE 无线规范
+592	KNX Association	https://www.knx.org/	标准认证	楼宇自动化标准
+593	DALI Alliance	https://www.dali-alliance.org/	标准认证	数字照明接口标准
+594	Modbus 组织	https://modbus.org/	标准认证	Modbus 协议规范与一致性测试
+595	EtherCAT Technology Group	https://www.ethercat.org/	标准认证	EtherCAT 规范与实现
+596	PROFIBUS & PROFINET	https://www.profibus.com/	标准认证	工业以太网与现场总线规范
+597	CAN in Automation	https://www.can-cia.org/	标准认证	CAN 与 CANopen 规范
+598	AUTOSAR	https://www.autosar.org/	标准认证	汽车软件架构标准
+599	RFC Editor	https://www.rfc-editor.org/	标准认证	互联网协议原文，TCP/IP 必查
+600	IETF	https://www.ietf.org/	标准认证	互联网标准制定与草案
+601	MQTT	https://mqtt.org/	标准认证	轻量物联网消息协议规范
+602	中国汽车工程学会	https://www.sae-china.org/	标准认证	汽车工程标准与会议
+603	中国合格评定国家认可委员会	https://www.cnas.org.cn/	标准认证	实验室认可与资质查询
+604	欧盟 CE 合规指南	https://single-market-economy.ec.europa.eu/single-market/ce-marking_en	标准认证	CE 标志适用指令与流程
+605	美国能源之星	https://www.energystar.gov/	标准认证	电源与设备能效要求
+606	DOE 能效	https://www.energy.gov/	标准认证	美国能效法规与测试
+607	欧盟能效 ErP	https://energy-efficient-products.ec.europa.eu/	标准认证	ErP 生态设计指令
+608	WEEE 指令	https://environment.ec.europa.eu/topics/waste-and-recycling/waste-electrical-and-electronic-equipment-weee_en	标准认证	电子废弃物回收责任
+609	电池法规	https://environment.ec.europa.eu/topics/waste-and-recycling/batteries_en	标准认证	欧盟新电池法规要求
+610	IEC 62133 电池安全	https://webstore.iec.ch/	标准认证	IEC 标准商店与文本查询
+611	IECEx 防爆认证	https://www.iecex.com/	标准认证	防爆产品认证体系
+612	ATEX 防爆指令	https://single-market-economy.ec.europa.eu/sectors/mechanical-engineering/equipment-potentially-explosive-atmospheres-atex_en	标准认证	欧盟防爆指令要求
+613	NEMA 外壳等级	https://www.nema.org/	标准认证	北美外壳防护等级
+614	国家标准化管理委员会	https://www.sac.gov.cn/	标准认证	国家标准立项与公告
+615	中国通信标准化协会	https://www.ccsa.org.cn/	标准认证	通信行业标准与文稿
+616	IEEE 802	https://www.ieee802.org/	标准认证	802.3/802.11 标准草案
+617	OPEN Alliance	https://opensig.org/	标准认证	车载以太网 100BASE-T1 规范
+618	Wireshark	https://www.wireshark.org/	测试测量	协议分析必备，含 USB/蓝牙解析
+619	Saleae	https://www.saleae.com/	测试测量	逻辑分析仪与协议解码软件好用
+620	PulseView	https://sigrok.org/wiki/PulseView	测试测量	开源逻辑分析仪前端
+621	sigrok	https://sigrok.org/	测试测量	开源信号采集框架
+622	Flashrom	https://www.flashrom.org/	测试测量	SPI Flash 读写与固件提取
+623	Rohde & Schwarz	https://www.rohde-schwarz.com/	测试测量	射频与 EMC 测量标杆
+624	Fluke	https://www.fluke.com/	测试测量	手持万用表与现场测量
+625	Anritsu 安立	https://www.anritsu.com/	测试测量	无线与有线测试，现场仪表强
+626	Teledyne LeCroy	https://teledynelecroy.com/	测试测量	高带宽示波器与串行协议分析
+627	Rigol 普源精电	https://www.rigol.com/	测试测量	国产仪器性价比高，入门首选
+628	Siglent 鼎阳科技	https://www.siglent.com/	测试测量	国产示波器与频谱仪，参数扎实
+629	Hantek 汉泰	https://www.hantek.com/	测试测量	低价 USB 仪器，学生与创客常用
+630	UNI-T 优利德	https://www.uni-trend.com/	测试测量	万用表与钳表，性价比高
+631	Hioki 日置	https://www.hioki.com/	测试测量	高精度记录与阻抗测量
+632	Advantest 爱德万	https://www.advantest.com/	测试测量	半导体测试机与量产测试
+633	Chroma 致茂	https://www.chromaate.com/	测试测量	电源测试与电子负载常用
+634	GW Instek 固纬	https://www.gwinstek.com/	测试测量	台式电源与示波器，实验室常用
+635	Aim-TTi	https://www.aimtti.com/	测试测量	实验室电源与信号源
+636	Pico Technology	https://www.picotech.com/	测试测量	USB 示波器与数据记录
+637	Total Phase	https://www.totalphase.com/	测试测量	I2C/SPI/USB 协议分析仪
+638	Ellisys	https://www.ellisys.com/	测试测量	蓝牙与 USB 协议分析权威
+639	周立功 ZLG	https://www.zlg.cn/	测试测量	CAN 总线与嵌入式工具，文档扎实
+640	Micsig 麦科信	https://www.micsig.com/	测试测量	平板示波器与高压差分探头
+641	PINTECH 品致	https://www.pintech.com.cn/	测试测量	高压差分探头与电流探头
+642	Schwarzbeck	https://www.schwarzbeck.de/	测试测量	EMC 天线与预测试设备
+643	Langer EMV	https://www.langer-emv.de/	测试测量	近场扫描与 EMC 诊断
+644	B&K Precision	https://www.bkprecision.com/	测试测量	电源与负载，性价比不错
+645	Stanford Research Systems	https://www.thinksrs.com/	测试测量	低噪声与精密测量仪器
+646	罗德与施瓦茨中国	https://www.rohde-schwarz.com.cn/	测试测量	R&S 中文站，射频与 EMC 资料
+647	中电科思仪 Ceyear	https://www.ceyear.com/	测试测量	国产频谱仪与网络分析仪
+648	同惠电子 Tonghui	https://www.tonghui.com.cn/	测试测量	LCR 表与元件参数测试
+649	艾诺仪器	https://www.ainuo.com.cn/	测试测量	电源测试与安规仪器
+650	创远仪器	https://www.transcom.com.cn/	测试测量	射频测试与信道仿真
+651	坤恒顺维	https://www.ksw-tech.com/	测试测量	信道模拟器与射频测试
+652	中国计量科学研究院	https://www.nim.ac.cn/	测试测量	计量校准与量值溯源
+653	致茂 Chroma	https://www.chroma.com/	测试测量	电源测试与自动化测试系统
+654	Fluke Calibration	https://www.flukecal.com/	测试测量	校准器与计量标准源
+655	Altium 资源中心	https://resources.altium.com/	信号电源完整性	PCB 设计与高速布线指南免费下载
+656	Bogatin Enterprises	https://www.bethesignal.com/	信号电源完整性	Eric Bogatin 的 SI 课程与资料
+657	Polar Instruments	https://www.polarinstruments.com/	信号电源完整性	阻抗计算与叠层设计工具
+658	Siemens HyperLynx	https://eda.sw.siemens.com/en-US/pcb/hyperlynx/	信号电源完整性	HyperLynx 做前仿真与规则检查
+659	EMC FastPass	https://emcfastpass.com/	信号电源完整性	EMC 整改思路与预测试方法
+660	DesignCon	https://www.designcon.com/	信号电源完整性	高速设计与 SI 专题会议
+661	Skyworks	https://www.skyworksinc.com/	射频天线	射频前端与开关
+662	MACOM	https://www.macom.com/	射频天线	射频与光通信器件
+663	Mini-Circuits	https://www.minicircuits.com/	射频天线	射频无源与模块，样品获取快
+664	Johanson Technology	https://www.johansontechnology.com/	射频天线	射频被动件与天线，匹配设计资料好
+665	移远 Quectel	https://www.quectel.com/	射频天线	蜂窝模组龙头，硬件设计手册齐全
+666	芯讯通 SIMCom	https://www.simcom.com/	射频天线	蜂窝与 Cat.1 模组常用
+667	广和通 Fibocom	https://www.fibocom.com/	射频天线	蜂窝模组与物联网方案
+668	Sequans	https://www.sequans.com/	射频天线	LTE 与物联网基带芯片
+669	利尔达 Lierda	https://www.lierda.com/	射频天线	无线模组与物联网方案
+670	有方 Neoway	https://www.neoway.com/	射频天线	电力与工业蜂窝模组
+671	美格智能 MeigSmart	https://www.meigsmart.com/	射频天线	5G 与智能模组
+672	卓胜微 Maxscend	https://www.maxscend.com/	射频天线	国产射频前端，开关与 LNA
+673	唯捷创芯 Vanchip	https://www.vanchip.com/	射频天线	国产射频功率放大器
+674	慧智微 SmarterMicro	https://www.smartermicro.com/	射频天线	可重构射频前端
+675	飞骧科技 Lansus	https://www.lansus.com/	射频天线	国产射频前端芯片
+676	Ansys HFSS	https://www.ansys.com/products/electronics/ansys-hfss	射频天线	三维电磁仿真行业标准
+677	微波射频网	https://www.mwrf.net/	射频天线	射频微波设计与资讯
+678	RF Cafe	https://www.rfcafe.com/	射频天线	射频公式与计算器大全
+679	Antenna-Theory.com	https://www.antenna-theory.com/	射频天线	天线原理讲解清晰，配图好
+680	ARRL	https://www.arrl.org/	射频天线	业余无线电协会，天线实践资料多
+681	微波仿真论坛	http://www.rfeda.cn/	射频天线	HFSS/CST 使用与射频设计讨论
+682	Microwaves101	https://www.microwaves101.com/	射频天线	微波基础百科，术语与公式速查
+683	RF Globalnet	https://www.rfglobalnet.com/	射频天线	射频行业新闻与白皮书
+684	紫光展锐 UNISOC	https://www.unisoc.com/	射频天线	国产基带与物联网 SoC
+685	翱捷科技 ASR	https://www.asrmicro.com/	射频天线	蜂窝基带与物联网芯片
+686	立积电子 RichWave	https://www.richwave.com.tw/	射频天线	WiFi 射频前端与开关
+687	络达 Airoha	https://www.airoha.com/	射频天线	蓝牙音频与无线 SoC
+688	泰凌微 Telink	https://www.telink-semi.com/	射频天线	低功耗无线 SoC
+689	联盛德 Winner Micro	https://www.winnermicro.com/	射频天线	WiFi MCU，简单联网方案
+690	亿佰特 EBYTE	https://www.ebyte.com/	射频天线	LoRa 与无线数传模块
+691	泽耀科技	https://www.zeyatech.com/	射频天线	无线数传与 LoRa 模块
+692	涂鸦智能 Tuya	https://www.tuya.com/	射频天线	IoT 模组与云平台，量产快
+693	阿里云	https://www.aliyun.com/	射频天线	物联网平台与云端服务
+694	华为云	https://www.huaweicloud.com/	射频天线	IoT 平台与企业云服务
+695	腾讯云	https://cloud.tencent.com/	射频天线	物联网通信与云服务
+696	百度智能云	https://cloud.baidu.com/	射频天线	AI 与边缘推理平台
+697	小米 IoT 开发者	https://iot.mi.com/	射频天线	米家生态接入与模组方案
+698	庆科 MXCHIP	https://www.mxchip.com/	射频天线	WiFi 模组与阿里生态方案
+699	中科蓝讯 Bluetrum	https://www.bluetrum.com/	射频天线	蓝牙音频 SoC
+700	高新兴物联	https://www.gosuncnwelink.com/	射频天线	车规蜂窝模组
+701	上海移柯 MobileTek	https://www.mobiletek.cn/	射频天线	蜂窝模组与物联网方案
+702	龙尚科技 LongSung	https://www.longsung.com/	射频天线	蜂窝模组与终端方案
+703	域格信息 YUGE	https://www.yuge.com/	射频天线	Cat.1 与蜂窝模组
+704	卓岚 ZLAN	https://www.zlmcu.com/	射频天线	串口转以太网与物联网网关
+705	宇泰科技 UTEK	https://www.utepo.com/	射频天线	工业以太网与串口设备
+706	三旺通信 3onedata	https://www.3onedata.com.cn/	射频天线	工业交换机与网关
+707	迈威通信 Maiwe	http://www.maiwe.com/	射频天线	工业通信设备
+708	映翰通 InHand	https://www.inhand.com.cn/	射频天线	工业路由器与物联网网关
+709	宏电 Hongdian	https://www.hongdian.com/	射频天线	DTU 与工业路由
+710	四信 Four-Faith	https://www.four-faith.com/	射频天线	无线数传与工业路由
+711	才茂 Caimore	https://www.caimore.com/	射频天线	无线数传与网关
+712	康耐德 Konnad	https://www.konnad.com/	射频天线	串口服务器与 IO 采集
+713	GrabCAD	https://grabcad.com/	机械热设计	结构与零件 3D 模型库
+714	Onshape	https://www.onshape.com/	机械热设计	云端 CAD，版本管理省心
+715	FreeCAD	https://www.freecad.org/	机械热设计	开源参数化 CAD
+716	OpenSCAD	https://openscad.org/	机械热设计	代码建模，适合参数化外壳
+717	McMaster-Carr	https://www.mcmaster.com/	机械热设计	标准件模型可直接下载
+718	MISUMI	https://www.misumi.com/	机械热设计	FA 工厂自动化零件与模型
+719	米思米中国	https://www.misumi.com.cn/	机械热设计	米思米中文站，下单与选型
+720	Henkel（导热材料）	https://www.henkel-adhesives.com/	机械热设计	导热界面材料与灌封胶
+721	Laird	https://www.laird.com/	机械热设计	导热垫与 EMI 屏蔽材料
+722	SimScale	https://www.simscale.com/	机械热设计	云端流体与散热仿真
+723	Ansys Icepak	https://www.ansys.com/products/electronics/ansys-icepak	机械热设计	电子散热仿真标准工具
+724	台达 Delta	https://www.deltaww.com/	机械热设计	风扇与电源，工业应用多
+725	ebm-papst	https://www.ebmpapst.com/	机械热设计	工业风机与高可靠风扇
+726	Sanyo Denki	https://www.sanyodenki.com/	机械热设计	风扇与伺服系统
+727	FreeCAD 论坛	https://forum.freecad.org/	机械热设计	结构建模问题问答
+728	Essentra Components	https://www.essentracomponents.com/	机械热设计	尼龙柱、护线圈与紧固件
+729	Heyco	https://www.heyco.com/	机械热设计	护线套与线缆固定件
+730	Prusa Blog	https://blog.prusa3d.com/	机械热设计	打印参数与结构设计经验
+731	长盈精密	https://www.ewpt.com/	机械热设计	精密结构件与连接器
+732	RepRap	https://reprap.org/	机械热设计	开源 3D 打印机鼻祖项目
+733	汉高 Henkel	https://www.henkel.com/	机械热设计	导热界面材料与灌封胶
+734	Nidec 尼得科	https://www.nidec.com/	机械热设计	风扇与小型电机
+735	Bossard	https://www.bossard.com/	机械热设计	紧固件与装配方案
+736	创想三维 Creality	https://www.creality.com/	机械热设计	桌面 3D 打印机与耗材
+737	纵维立方 Anycubic	https://www.anycubic.com/	机械热设计	光固化与 FDM 打印
+738	draw.io	https://www.drawio.com/	效率工具	系统框图与流程图，离线可用
+739	Excalidraw	https://excalidraw.com/	效率工具	手绘风格框图，讨论方案快
+740	Mermaid	https://mermaid.js.org/	效率工具	文本生成图，便于版本管理
+741	Mermaid Live	https://mermaid.live/	效率工具	Mermaid 在线编辑与导出
+742	PlantUML	https://plantuml.com/	效率工具	时序图与状态机图快速生成
+743	Visio	https://www.microsoft.com/en-us/microsoft-365/visio/flowchart-software	效率工具	企业环境常用，模板多
+744	Lucidchart	https://www.lucidchart.com/	效率工具	在线协作框图与架构图
+745	Notion	https://www.notion.so/	效率工具	项目文档与设计记录管理
+746	Obsidian	https://obsidian.md/	效率工具	本地 Markdown 知识库，适合长期积累
+747	Zotero	https://www.zotero.org/	效率工具	手册与论文管理，自动生成引用
+748	WPS Office	https://www.wps.cn/	效率工具	BOM 与测试数据整理，国内常用
+749	LibreOffice	https://www.libreoffice.org/	效率工具	替代 Office，处理 BOM 与报告
+750	PuTTY	https://www.putty.org/	效率工具	串口与 SSH 连接基础工具
+751	MobaXterm	https://mobaxterm.mobatek.net/	效率工具	多标签终端与文件传输
+752	WinSCP	https://winscp.net/	效率工具	板上文件传输
+753	7-Zip	https://www.7-zip.org/	效率工具	处理厂商资料包
+754	Everything	https://www.voidtools.com/	效率工具	本地文件秒搜，找手册神器
+755	PowerToys	https://github.com/microsoft/PowerToys/	效率工具	窗口管理与快捷工具集
+756	Sysinternals	https://learn.microsoft.com/en-us/sysinternals/	效率工具	进程与句柄诊断工具集
+757	Rufus	https://rufus.ie/	效率工具	制作启动 U 盘
+758	Ventoy	https://www.ventoy.net/	效率工具	多系统镜像启动盘
+759	balenaEtcher	https://etcher.balena.io/	效率工具	树莓派镜像烧写
+760	少数派	https://sspai.com/	效率工具	效率工具与方法
+761	小众软件	https://www.appinn.com/	效率工具	实用小工具推荐
+762	Mermaid 文档	https://mermaid.js.org/intro/	效率工具	Mermaid 语法参考
+763	draw.io 桌面版	https://github.com/jgraph/drawio-desktop	效率工具	离线框图工具
+764	Figma	https://www.figma.com/	效率工具	上位机界面与产品原型
+765	Penpot	https://penpot.app/	效率工具	开源设计协作工具
+766	Inkscape	https://inkscape.org/	效率工具	矢量图与面板丝印图
+767	GIMP	https://www.gimp.org/	效率工具	图片标注与截图处理
+768	ImageMagick	https://imagemagick.org/	效率工具	批量改图与生成缩略图
+769	FFmpeg	https://ffmpeg.org/	效率工具	录屏转码与截图
+770	OBS Studio	https://obsproject.com/	效率工具	调试过程录屏与演示
+771	Audacity	https://www.audacityteam.org/	效率工具	音频采集与频谱查看
+772	Git	https://git-scm.com/	代码数据	版本控制标准，文档可离线看
+773	CMake	https://cmake.org/	代码数据	跨平台构建系统标准
+774	Meson	https://mesonbuild.com/	代码数据	更现代的构建系统
+775	Ninja	https://ninja-build.org/	代码数据	高速构建执行器
+776	Clang / LLVM	https://clang.llvm.org/	代码数据	编译器与静态分析工具
+777	clang-tidy	https://clang.llvm.org/extra/clang-tidy/	代码数据	代码规范与现代化重构
+778	Valgrind	https://valgrind.org/	代码数据	内存泄漏与越界检查
+779	GDB	https://sourceware.org/gdb/	代码数据	调试器标准，配合 OpenOCD
+780	Doxygen	https://www.doxygen.nl/	代码数据	代码注释生成文档
+781	Graphviz	https://graphviz.org/	代码数据	用文本画结构图，架构文档常用
+782	Gitee 码云	https://gitee.com/	代码数据	国内访问快，镜像与国产项目多
+783	Bitbucket	https://bitbucket.org/	代码数据	与 Jira 集成的私有仓库
+784	Sourcegraph	https://sourcegraph.com/	代码数据	跨仓库代码搜索，看实现很方便
+785	Desmos	https://www.desmos.com/	代码数据	在线函数绘图，滤波器曲线直观
+786	Wolfram Alpha	https://www.wolframalpha.com/	代码数据	符号计算与单位换算，验算神器
+787	Symbolab	https://www.symbolab.com/	代码数据	带步骤的方程与积分求解
+788	Python	https://www.python.org/	代码数据	测试脚本与数据处理首选
+789	NumPy	https://numpy.org/	代码数据	数组运算与信号处理基础
+790	SciPy	https://scipy.org/	代码数据	滤波、拟合与优化
+791	Matplotlib	https://matplotlib.org/	代码数据	测试数据出图与报告
+792	Jupyter	https://jupyter.org/	代码数据	交互式分析与实验记录
+793	Google Colab	https://colab.research.google.com/	代码数据	免配置跑 Python 与 AI 模型
+794	MATLAB	https://www.mathworks.com/	代码数据	信号处理与控制系统设计
+795	GNU Octave	https://octave.org/	代码数据	免费兼容 MATLAB 语法
+796	Anaconda	https://www.anaconda.com/	代码数据	Python 环境与科学计算包管理
+797	VS Code	https://code.visualstudio.com/	代码数据	写固件与脚本的通用编辑器
+798	CLion	https://www.jetbrains.com/clion/	代码数据	C/C++ 重构与调试强
+799	radare2	https://rada.re/n/	代码数据	逆向工程框架
+800	Docker	https://www.docker.com/	代码数据	统一构建与测试环境
+801	VirtualBox	https://www.virtualbox.org/	代码数据	跑 Linux 编译环境
+802	OpenSSL	https://www.openssl.org/	代码数据	TLS 与证书工具
+803	Grafana	https://grafana.com/	代码数据	测试数据与设备监控看板
+804	Eclipse Mosquitto	https://mosquitto.org/	代码数据	轻量 MQTT 服务器
+805	Eclipse Paho	https://www.eclipse.org/paho/	代码数据	多语言 MQTT 客户端
+806	EMQX	https://www.emqx.io/	代码数据	高性能 MQTT 平台
+807	ThingsBoard	https://thingsboard.io/	代码数据	设备管理与可视化平台
+808	PyPI	https://pypi.org/	代码数据	Python 包索引
+809	crates.io	https://crates.io/	代码数据	Rust 生态包索引
+810	Conan	https://conan.io/	代码数据	C/C++ 依赖与二进制包管理
+811	Awesome Lists	https://github.com/sindresorhus/awesome	代码数据	各类优质资源清单入口
+812	MathWorks 文档	https://www.mathworks.com/help/	代码数据	MATLAB/Simulink 官方文档
+813	Python 官方文档	https://docs.python.org/3/	代码数据	Python 标准库与教程
+814	NumPy 文档	https://numpy.org/doc/	代码数据	NumPy 用法参考
+815	SciPy 文档	https://docs.scipy.org/	代码数据	滤波与信号处理函数参考
+816	Matplotlib 文档	https://matplotlib.org/stable/	代码数据	图表样式与导出
+817	scikit-learn	https://scikit-learn.org/	代码数据	传感器数据分类与异常检测
+818	ONNX	https://onnx.ai/	代码数据	模型格式互转与部署
+819	Edge Impulse	https://www.edgeimpulse.com/	代码数据	端侧模型训练与部署
+820	Ultralytics YOLO	https://www.ultralytics.com/	代码数据	YOLO 系列训练与部署
+821	村田 Murata	https://www.murata.com/	无源连接器	被动件龙头，选型工具与仿真模型全
+822	TDK	https://www.tdk.com/	无源连接器	被动件与磁性材料
+823	国巨 Yageo	https://www.yageo.com/	无源连接器	电阻电容主力，料号覆盖面广
+824	三星电机	https://www.samsungsem.com/	无源连接器	MLCC 与封装基板
+825	太阳诱电 Taiyo Yuden	https://www.ty-top.com/	无源连接器	MLCC 与功率电感
+826	KEMET（Yageo）	https://www.kemet.com/	无源连接器	钽电容与薄膜电容
+827	松下工业	https://industrial.panasonic.com/	无源连接器	元器件与工业方案
+828	尼吉康 Nichicon	https://www.nichicon.co.jp/	无源连接器	电解电容老牌
+829	伍尔特 Wurth	https://www.we-online.com/	无源连接器	被动件与 EMC 器件，样品友好
+830	TE Connectivity	https://www.te.com/	无源连接器	连接器龙头，选型与 3D 模型全
+831	Molex	https://www.molex.com/	无源连接器	连接器与线束方案
+832	Amphenol 安费诺	https://www.amphenol.com/	无源连接器	连接器集团，射频与军工线丰富
+833	JST	https://www.jst.com/	无源连接器	小间距线对板连接器常用
+834	Hirose 广濑	https://www.hirose.com/	无源连接器	板对板与射频连接器
+835	菲尼克斯 Phoenix Contact	https://www.phoenixcontact.com/	无源连接器	工业端子与保护器件
+836	顺络电子 Sunlord	https://www.sunlordinc.com/	无源连接器	国产电感与磁珠主力
+837	Amphenol RF	https://www.amphenolrf.com/	无源连接器	射频连接器与线缆组件
+838	Rosenberger	https://www.rosenberger.com/	无源连接器	射频连接器与测试附件
+839	Huber+Suhner	https://www.hubersuhner.com/	无源连接器	射频线缆与连接器，损耗参数全
+840	Radiall	https://www.radiall.com/	无源连接器	射频与航空连接器
+841	电连技术 ECT	https://www.ectsz.com/	无源连接器	国产射频与微型连接器
+842	立讯精密	https://www.luxshare-ict.com/	无源连接器	连接器与线束制造
+843	中航光电	https://www.jonhon.cn/	无源连接器	军工与高可靠连接器
+844	光颉 Viking Tech	https://www.viking.com.tw/	无源连接器	精密电阻与合金电阻
+845	Susumu	https://www.susumu.co.jp/	无源连接器	高精度薄膜电阻
+846	Rubycon	https://www.rubycon.co.jp/	无源连接器	铝电解与固态电容
+847	Cornell Dubilier	https://www.cde.com/	无源连接器	薄膜与功率电容
+848	WIMA	https://www.wima.de/	无源连接器	薄膜电容，音频与功率用
+849	Schurter	https://www.schurter.com/	无源连接器	保险丝、电源入口与开关
+850	C&K	https://www.ckswitches.com/	无源连接器	拨码与轻触开关
+851	Grayhill	https://www.grayhill.com/	无源连接器	旋转编码器与开关
+852	Eaton	https://www.eaton.com/	无源连接器	电路保护与配电
+853	Bel Fuse	https://www.belfuse.com/	无源连接器	保险丝与磁性元件
+854	Harwin	https://www.harwin.com/	无源连接器	高可靠板对板连接器
+855	Preci-Dip	https://www.precidip.com/	无源连接器	排针排母与测试针
+856	Mill-Max	https://www.mill-max.com/	无源连接器	弹簧针与精密连接器
+857	Micro Crystal	https://www.microcrystal.com/	无源连接器	微型晶振与实时时钟
+858	NDK	https://www.ndk.com/	无源连接器	车规晶振与时钟器件
+859	Kyocera Electronic Devices	https://ele.kyocera.com/	无源连接器	晶振与陶瓷封装
+860	SiTime	https://www.sitime.com/	无源连接器	MEMS 时钟，抗振与可编程
+861	IQD	https://www.iqdfrequencyproducts.com/	无源连接器	频率器件与车规晶振
+862	Connor-Winfield	http://www.connorwinfield.com/	无源连接器	同步时钟与高稳晶振
+863	Statek	https://www.statek.com/	无源连接器	微型与高可靠晶振
+864	Golledge	https://golledge.com/	无源连接器	定制频率器件
+865	Taitien	https://www.taitien.com/	无源连接器	晶振与温度补偿振荡器
+866	厚声电子 Uniohm	https://www.uniohm.com/	无源连接器	贴片电阻与排阻
+867	大毅科技 TA-I	https://www.tai.com.tw/	无源连接器	电阻与保护器件
+868	华新科技 Walsin	https://www.walsin.com/	无源连接器	MLCC 与被动件，交期稳定
+869	三环集团	https://www.cctc.cc/	无源连接器	陶瓷封装与 MLCC
+870	火炬电子	http://www.torch.cn/	无源连接器	军工与高可靠电容
+871	艾华集团	https://www.aishi.com/	无源连接器	铝电解电容主力
+872	江海股份	https://www.jianghai.com/	无源连接器	铝电解与薄膜电容
+873	法拉电子	https://www.faratronic.com.cn/	无源连接器	薄膜电容与电力电子
+874	铜峰电子	https://www.tongfeng.com.cn/	无源连接器	薄膜电容与材料
+875	京泉华	http://www.jqh.com.cn/	无源连接器	变压器与磁性元件
+876	伊戈尔	https://www.eaglerise.com/	无源连接器	变压器与电源组件
+877	Schaffner	https://www.schaffner.com/	无源连接器	EMC 滤波器与磁性件
+878	Omron 电子元件	https://components.omron.com/	无源连接器	继电器与开关，选型资料全
+879	IDEC	https://www.idec.com/	无源连接器	工业开关与安全器件
+880	Standex Electronics	https://standexelectronics.com/	无源连接器	干簧管与液位传感
+881	Murata 中文	https://www.murata.com/zh-cn	无源连接器	村田中文选型与仿真
+882	TDK 中文	https://www.tdk.com.cn/	无源连接器	TDK 中文站
+883	TE 中文	https://www.te.com.cn/	无源连接器	TE 中文选型与 3D 模型
+884	Molex 中文	https://www.molex.com.cn/	无源连接器	Molex 中文站
+885	徕木股份	http://www.laimu.com.cn/	无源连接器	汽车与精密连接器
+886	永贵电器	https://www.yonggui.com/	无源连接器	轨交与工业连接器
+887	Neutrik	https://www.neutrik.com/	无源连接器	专业音频连接器
+888	Cliff Electronics	https://www.cliffuk.co.uk/	无源连接器	面板与机箱连接器
+889	Lumberg	https://www.lumberg.com/	无源连接器	工业圆形连接器
+890	Binder	https://www.binder-connector.com/	无源连接器	M8/M12 圆形连接器
+891	Fischer Connectors	https://www.fischerconnectors.com/	无源连接器	高可靠推拉自锁连接器
+892	Souriau	https://www.souriau.com/	无源连接器	航空与军工连接器
+893	ITT Cannon	https://www.ittcannon.com/	无源连接器	军工与工业连接器
+894	JAE	https://www.jae.com/	无源连接器	细间距板对板与车规连接器
+895	Weidmüller	https://www.weidmuller.com/	无源连接器	工业端子与连接方案
+896	WAGO 万可	https://www.wago.com/	无源连接器	弹簧笼式端子，免螺丝接线
+897	DEGSON  DEGSON	https://www.degson.com/	无源连接器	国产工业端子，交期与价格友好
+898	宏发股份	https://www.hongfa.com/	无源连接器	继电器主力，功率与信号继电器
+899	松乐继电器	http://www.songle.com/	无源连接器	通用继电器，性价比高
+900	Bosch Sensortec	https://www.bosch-sensortec.com/	传感器光电	MEMS 传感器，IMU 与气压计常用
+901	Sensirion	https://www.sensirion.com/	传感器光电	温湿度与气体传感器标杆
+902	霍尼韦尔传感	https://sps.honeywell.com/	传感器光电	工业与航空传感器
+903	ams OSRAM	https://ams-osram.com/	传感器光电	光学传感与发射器件
+904	Allegro MicroSystems	https://www.allegromicro.com/	传感器光电	霍尔与电机驱动芯片
+905	汇顶科技 Goodix	https://www.goodix.com/	传感器光电	指纹与触控芯片
+906	Cree LED	https://www.cree-led.com/	传感器光电	大功率 LED 与照明方案
+907	Lumileds	https://www.lumileds.com/	传感器光电	车用与通用照明 LED
+908	日亚 Nichia	https://www.nichia.co.jp/	传感器光电	LED 与激光二极管技术领先
+909	首尔半导体	https://www.seoulsemicon.com/	传感器光电	LED 与背光方案
+910	Bridgelux	https://www.bridgelux.com/	传感器光电	COB 与照明模组
+911	三安光电	https://www.sanan-e.com/	传感器光电	LED 与化合物半导体
+912	国星光电	https://www.nationstar.com/	传感器光电	LED 封装与显示器件
+913	亿光 Everlight	https://www.everlight.com/	传感器光电	光耦与红外器件
+914	光宝 Lite-On	https://www.liteon.com/	传感器光电	光耦与光电组件
+915	思特威 SmartSens	https://www.smartsenstech.com/	传感器光电	安防与机器视觉 CMOS
+916	格科微 GalaxyCore	https://www.gcoreinc.com/	传感器光电	手机与消费类 CMOS
+917	炜盛科技 Winsen	https://www.winsentech.com/	传感器光电	气体传感器品类齐全
+918	汉威科技	https://www.hanwei.cn/	传感器光电	气体检测与传感器模组
+919	矽睿科技 QST	https://www.qstcorp.com/	传感器光电	MEMS 惯性传感器
+920	深迪半导体 Senodia	https://www.senodia.com/	传感器光电	陀螺仪与惯性器件
+921	多维科技 Doway	https://www.dowaytech.com/	传感器光电	磁传感器与 TMR 器件
+922	欧姆龙 Omron	https://www.omron.com/	传感器光电	继电器、传感器与自动化器件
+923	基恩士 Keyence	https://www.keyence.com/	传感器光电	工业传感与视觉，选型资料极全
+924	西克 SICK	https://www.sick.com/	传感器光电	工业光电与安全传感器
+925	ifm	https://www.ifm.com/	传感器光电	工业传感器与 IO-Link
+926	倍加福 Pepperl+Fuchs	https://www.pepperl-fuchs.com/	传感器光电	接近开关与本安防爆器件
+927	奥托尼克斯 Autonics	https://www.autonics.com/	传感器光电	传感器与温控器，性价比好
+928	三菱电机	https://www.mitsubishielectric.com/	传感器光电	PLC 与伺服系统
+929	施耐德电气	https://www.se.com/	传感器光电	电气与自动化器件
+930	西门子	https://www.siemens.com/	传感器光电	工业自动化与数字化
+931	ABB	https://www.abb.com/	传感器光电	电气与工业机器人
+932	罗克韦尔自动化	https://www.rockwellautomation.com/	传感器光电	北美工业自动化主力
+933	华工科技	https://www.hgtech.com.cn/	传感器光电	激光加工与光通信器件
+934	大立科技	https://www.dali-tech.com/	传感器光电	非制冷红外与热像
+935	睿创微纳	http://www.raytrontek.com/	传感器光电	红外焦平面探测器
+936	海康威视	https://www.hikvision.com/	传感器光电	安防与机器视觉方案
+937	大华股份	https://www.dahuatech.com/	传感器光电	安防与视频物联
+938	宇视科技 Uniview	https://www.uniview.com/	传感器光电	视频监控方案
+939	长光华芯	https://www.everbrightphotonics.com/	传感器光电	半导体激光芯片
+940	光迅科技 Accelink	https://www.accelink.com/	传感器光电	光模块与光器件
+941	新易盛 Eoptolink	https://www.eoptolink.com/	传感器光电	高速光模块
+942	天孚通信 TFC	https://www.tfcsz.com/	传感器光电	光无源器件与封装
+943	仕佳光子	https://www.sjphotons.com/	传感器光电	PLC 分路器与光芯片
+944	Dialight	https://www.dialight.com/	传感器光电	工业指示灯与 LED
+945	Lumex	https://www.lumex.com/	传感器光电	LED 与显示器件
+946	VCC	https://vcclite.com/	传感器光电	面板指示灯与导光件
+947	京东方 BOE	https://www.boe.com/	传感器光电	面板与显示方案，规格书齐全
+948	天马微电子	https://www.tianma.cn/	传感器光电	中小尺寸与车载显示
+949	维信诺	https://www.visionox.com/	传感器光电	柔性 OLED 与穿戴显示
+950	龙腾光电	https://www.everdisplay.com/	传感器光电	工业与消费类 LCD 面板
+951	舜宇光学	https://www.sunnyoptical.com/	传感器光电	光学镜头与摄像模组
+952	电源网	https://www.dianyuan.com/	电源电池	电源工程师社区与资料
+953	Vicor	https://www.vicorpower.com/	电源电池	高密度模块电源与电源架构
+954	Traco Power	https://www.tracopower.com/	电源电池	工业级隔离电源模块
+955	明纬 Mean Well	https://www.meanwell.com/	电源电池	标准开关电源，选型与认证齐全
+956	金升阳 MORNSUN	https://www.mornsun.cn/	电源电池	国产隔离电源模块主力
+957	力神电池	https://www.lishen.com.cn/	电源电池	锂电芯与电池包
+958	宁德时代 CATL	https://www.catl.com/	电源电池	动力与储能电池龙头
+959	亿纬锂能 EVE	https://www.evebattery.com/	电源电池	锂原电池与动力电池
+960	比亚迪	https://www.byd.com/	电源电池	电池与整车方案
+961	鹏辉能源	https://www.greatpower.net/	电源电池	消费与储能电池
+962	欣旺达	https://www.sunwoda.com/	电源电池	消费与动力电池包
+963	德赛电池	https://www.desay.com/	电源电池	电池 pack 与 BMS
+964	珠海冠宇	https://www.cosmx.com/	电源电池	聚合物锂电池
+965	松下能源	https://www.panasonic.com/global/energy.html	电源电池	圆柱与方形电芯
+966	三星 SDI	https://www.samsungsdi.com/	电源电池	锂电芯与储能方案
+967	LG Energy Solution	https://www.lgensol.com/	电源电池	动力与储能电芯
+968	Duracell	https://www.duracell.com/	电源电池	碱性电池与纽扣电池
+969	南孚电池	https://www.nanfu.com/	电源电池	国内碱性电池品牌
+970	电池中国网	http://www.cbea.com/	电源电池	电池产业资讯与数据
+971	中国化学与物理电源行业协会	https://www.ciaps.org.cn/	电源电池	电池行业标准与统计
+972	充电头网	https://www.chongdiantou.com/	电源电池	充电器拆解与协议实测，数据很实
+973	CUI Inc	https://www.cui.com/	电源电池	电源模块与连接器
+974	Artesyn	https://www.artesyn.com/	电源电池	通信与医疗电源
+975	Advanced Energy	https://www.advancedenergy.com/	电源电池	射频与工业电源
+976	XP Power	https://www.xppower.com/	电源电池	医疗与工业电源模块
+977	Cosel	https://www.cosel.co.jp/	电源电池	高可靠工业开关电源
+978	第一电动网	https://www.d1ev.com/	电源电池	电动车与三电资讯
+979	麦格米特	https://www.megmeet.com/	电源电池	电源与工业驱动
+980	欧陆通	https://www.honor-cn.com/	电源电池	电源适配器与服务器电源
+981	茂硕电源	https://www.mosopower.com/	电源电池	LED 驱动与开关电源
+982	航嘉 Huntkey	https://www.huntkey.com/	电源电池	PC 电源与适配器
+983	长城电源	https://www.gwpst.com/	电源电池	服务器与工业电源
+984	TDK-Lambda	https://www.tdk-lambda.com/	电源电池	工业与医疗电源
+985	Cincon	https://www.cincon.com/	电源电池	电源适配器与 DC-DC
+986	SL Power	https://www.slpower.com/	电源电池	医疗与工业电源
+987	GlobTek	https://www.globtek.com/	电源电池	电源适配器与定制电源
+988	FSP 全汉	https://www.fsp-group.com/	电源电池	PC 与服务器电源
+989	中国电源学会	https://www.cpss.org.cn/	电源电池	电源学术会议与标准
+990	OFweek 电源网	https://dianyuan.ofweek.com/	电源电池	电源行业资讯与新品
+991	猎聘	https://www.liepin.com/	职业招聘	中高端硬件岗位较多
+992	BOSS直聘	https://www.zhipin.com/	职业招聘	直接与用人方沟通，效率高
+993	智联招聘	https://www.zhaopin.com/	职业招聘	综合岗位，覆盖城市广
+994	前程无忧 51job	https://www.51job.com/	职业招聘	老牌招聘平台，制造业岗位多
+995	看准网	https://www.kanzhun.com/	职业招聘	公司与岗位评价，面试前参考
+996	脉脉	https://maimai.cn/	职业招聘	行业人脉与内推信息
+997	应届生求职网	https://www.yingjiesheng.com/	职业招聘	校招信息与笔面经
+998	LinkedIn	https://www.linkedin.com/	职业招聘	外企与海外岗位，行业人脉
+999	实习僧	https://www.shixiseng.com/	职业招聘	实习岗位，硬件实习机会多
+1000	牛客网	https://www.nowcoder.com/	职业招聘	硬件笔试与面试题库
