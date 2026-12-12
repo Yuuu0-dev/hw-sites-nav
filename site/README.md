@@ -1,5 +1,7 @@
 # 硬件工程师资源导航（静态站）
 
+在线版：**https://yuuu0-dev.github.io/hw-sites-nav/**
+
 由 `out/hardware_sites_1000.json` 生成的纯静态导航站，无框架、无 CDN、无构建步骤。
 
 ## 本地打开
